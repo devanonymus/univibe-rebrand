@@ -19,8 +19,6 @@
 .footer-top h2{font-size:14px}
 .footer-top a:not(.brand){font-size:13px}
 .footer-bottom{font-size:12px}
-.guide-trigger{position:fixed;right:18px;bottom:18px;z-index:80;border-radius:50%;background:var(--blue);height:48px;width:48px;color:white;display:grid;place-items:center;box-shadow:0 6px 25px #0f173336;border:1px solid #ffffff42}
-.guide-trigger:hover{background:#2232dc}
 .contact-form .action,.page-hero .action-primary,.commercial-home .action:not(.action-text),.contact-band .action{border-radius:30px}
 
 /* Apertura */
@@ -199,14 +197,10 @@ html{scroll-padding-top:calc(var(--header) + 1px)}
 }
 
 @media(max-width:1300px) and (min-width:981px){
- .guide-trigger{width:44px;height:44px;right:7px;bottom:14px}
  main .container,.footer .container{padding-inline:max(56px,var(--gutter))}
  .header-inner,.utility-bar>.container{padding-inline:max(56px,var(--gutter))}
 }
 @media(max-width:980px){
- .guide-trigger{position:static;background:none;box-shadow:none;color:var(--blue);width:44px;height:44px;border:0}
- .guide-trigger:hover{background:#eef0ff}
- .guide-trigger svg{width:21px;height:21px}
 }
 @media(max-width:360px){
  .header-inner{gap:4px;padding-right:10px}
@@ -231,8 +225,6 @@ html{scroll-padding-top:calc(var(--header) + 1px)}
 .service-description li::marker{color:var(--blue)}
 .service-description .action svg{margin:0;align-self:center}
 .services .section-copy{position:sticky;top:calc(var(--header) + 52px)}
-.guide-dialog{overflow-y:auto;max-height:calc(100dvh - 48px)}
-.guide-dialog>a{padding-block:12px}
 .innovation-link{margin-top:32px}
 @media(max-width:1180px){
  .service-shortcuts>.container{gap:10px}

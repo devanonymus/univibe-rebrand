@@ -32,10 +32,7 @@ check /robots.txt 200 'https://www.univibegroup.it/sitemap.xml'
 check /sitemap.xml 200 '<urlset'
 count="$(grep -o '<loc>' "$tmp/body"|wc -l|tr -d ' ')"
 [[ "$count" = 76 ]] || { echo "Sitemap inattesa, URL trovati $count";exit 1; }
-check /api/private/instructions.php 403
-check /api/chat.php 200 '"version":"univibe-aruba-2026-12"'
-if grep -Fq '"ready":true' "$tmp/body";then
- echo 'Configurazione UVI rilevata. Il test non invia messaggi a OpenAI.'
-else
- echo 'Chat UVI in attesa di configurazione. La guida ai servizi è disponibile.'
-fi
+check /api/private/tickets.php 403
+check /api/ticket.php 200 '"version":"univibe-ticket-v1"'
+check /api/chat.php 410
+echo "Verifica completata senza inviare ticket."

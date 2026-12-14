@@ -219,16 +219,12 @@ dialog{border:0;padding:40px;color:var(--graphite);background:#fff;max-width:cal
 dialog::backdrop{background:#080a0fa8;backdrop-filter:blur(3px)}
 .dialog-close{position:absolute;right:12px;top:12px}
 .preference-dialog{width:640px}
-.preference-dialog h2,.guide-dialog h2{font-size:34px;margin:20px 0}
+.preference-dialog h2{font-size:34px;margin:20px 0}
 .preference-dialog>p:not(.eyebrow){font-size:14px;margin-bottom:25px}
 .preference-row{display:flex;align-items:center;justify-content:space-between;gap:30px;border-top:1px solid var(--silver);padding:20px 0;font-size:14px}
 .preference-row p{font-size:12px;margin-top:7px}
 .preference-row input{width:20px;height:20px;accent-color:var(--blue)}
 .preference-dialog .dialog-actions{margin-top:22px}
-.guide-dialog{position:fixed;inset:auto 24px 24px auto;margin:0;width:410px}
-.guide-dialog>p:not(.eyebrow){font-size:14px;margin:20px 0}
-.guide-dialog>a{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:18px 0;border-top:1px solid var(--silver);font-size:14px}
-.guide-dialog>a:hover{color:var(--blue)}
 .mobile-dialog{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:24px}
 .mobile-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:40px}
 .mobile-dialog nav{display:flex;flex-direction:column}
@@ -363,8 +359,6 @@ dialog::backdrop{background:#080a0fa8;backdrop-filter:blur(3px)}
   .contact-detail{font-size:16px}
   .legal-copy h2{font-size:28px}
   .legal-copy p{font-size:15px}
-  .guide-dialog{inset:auto 16px 16px 16px;width:auto;padding:28px}
-  .guide-dialog h2{font-size:30px}
   .preference-dialog{padding:28px}
   .preference-dialog h2{font-size:28px}
   .preference-dialog .dialog-actions{display:grid;grid-template-columns:1fr}

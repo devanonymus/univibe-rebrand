@@ -6,7 +6,7 @@ const official=process.env.RAILWAY_SERVICE_ID==='d4d6d0ff-da59-4728-a595-ce9169f
  && process.env.RAILWAY_ENVIRONMENT_ID==='4ebd4b58-a1cb-4583-9088-b52dc3a78ba6';
 const publish=official||process.env.SITE_INDEXABLE==='true';
 Object.assign(process.env,{
- NEXT_TELEMETRY_DISABLED:'1',NEXT_PUBLIC_UVI:publish?'on':'off',
+ NEXT_TELEMETRY_DISABLED:'1',
  SITE_INDEXABLE:String(publish),
  NEXT_PUBLIC_SITE_URL:publish?target:(process.env.NEXT_PUBLIC_SITE_URL||'http://localhost:3000')
 });

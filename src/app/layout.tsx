@@ -12,6 +12,7 @@ import './brand.css';
 import './promotion.css';
 import './experience.css';
 import './funding.css';
+import './ticket.css';
 import {SoftwarePromo} from '@/components/software-promo';
 import {Header} from '@/components/header';
 import {Footer} from '@/components/footer';
