@@ -1,3 +1,5 @@
+import {grants} from '@/content/bandi';
+import {expertise} from '@/content/competencies';
 import {site} from '@/lib/config';
 import {absolute,home,seoMetadata,type Entry} from '@/lib/seo';
 import {divisions,portfolio} from '@/content/catalog';
@@ -13,7 +15,7 @@ export function StructuredData({page=home,trail=[]}:{page?:Entry;trail?:Crumb[]}
   {...web,'@type':'WebSite',url:root,name:site.name,publisher:org,inLanguage:'it-IT'}
  ];
  const type=page.slug==='azienda'?'AboutPage':page.slug==='contatti'?'ContactPage':
-   ['prodotti','soluzioni','settori','insights','ventures'].includes(page.slug)?'CollectionPage':'WebPage';
+   ['bandi','prodotti','soluzioni','settori','insights','ventures'].includes(page.slug)?'CollectionPage':'WebPage';
  const item:Record<string,unknown>={...id,'@type':type,url,name:page.title,description:desc,inLanguage:'it-IT',isPartOf:web,publisher:org};
  graph.push(item);
  if(trail.length){
@@ -31,8 +33,8 @@ export function StructuredData({page=home,trail=[]}:{page?:Entry;trail?:Crumb[]}
  }else if(['prodotti/salon-pro','prodotti/serravia'].includes(page.slug)){
    graph.push({...base,'@type':'SoftwareApplication',applicationCategory:'BusinessApplication',creator:org});
    item.mainEntity=entity;
- }else if(['prodotti','soluzioni'].includes(page.slug)){
-   const list=page.slug==='prodotti'?portfolio:divisions.map(d=>({...d,slug:'soluzioni/'+d.slug}));
+ }else if(['bandi','prodotti','soluzioni'].includes(page.slug)){
+   const list=page.slug==='prodotti'?portfolio:page.slug==='bandi'?grants.map(g=>({title:g.name,slug:'bandi/'+g.slug})):[...divisions.map(d=>({...d,slug:'soluzioni/'+d.slug})),...expertise];
    graph.push({...entity,'@type':'ItemList',itemListElement:list.map((d,i)=>({'@type':'ListItem',position:i+1,name:d.title,url:absolute(d.slug)}))});
    item.mainEntity=entity;
  }else if(!page.slug||page.slug==='azienda')item.about=org;

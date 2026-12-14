@@ -22,13 +22,16 @@ check() {
 }
 check / 200 'software-promo'
 check /soluzioni/digital-engineering 200 'Software'
+check /bandi 200 'MiniPIA'
+check /bandi/microprestito-puglia 200 'Microprestito Puglia'
+check /soluzioni/sistemi-hardware 200 'hardware'
 check /contatti 200 'info@univibegroup.it'
 check /privacy-policy 200 'hosting Aruba'
 check /servizi/software-engineering 301
 check /robots.txt 200 'https://www.univibegroup.it/sitemap.xml'
 check /sitemap.xml 200 '<urlset'
 count="$(grep -o '<loc>' "$tmp/body"|wc -l|tr -d ' ')"
-[[ "$count" = 47 ]] || { echo "Sitemap inattesa, URL trovati $count";exit 1; }
+[[ "$count" = 76 ]] || { echo "Sitemap inattesa, URL trovati $count";exit 1; }
 check /api/private/instructions.php 403
 check /api/chat.php 200 '"version":"univibe-aruba-2026-12"'
 if grep -Fq '"ready":true' "$tmp/body";then

@@ -1,3 +1,4 @@
+import {FundingHome} from '@/components/funding';
 import {ServiceFinder} from '@/components/service-finder';
 import {introduction,divisions} from '@/content/catalog';
 import type {Metadata} from 'next';
@@ -50,7 +51,7 @@ export default function Home(){
      <Image src="/images/tecnologia-univibe.webp" width={1536} height={1024} sizes="(max-width:760px) 118vw, 65vw" priority unoptimized alt=""/>
      <Link href="/soluzioni/digital-engineering" className="layer-label top-label"><Code2 size={17} aria-hidden="true"/> Software <ArrowUpRight size={14} aria-hidden="true"/></Link>
      <Link href="/soluzioni/marketing-comunicazione" className="layer-label middle-label"><TrendingUp size={17} aria-hidden="true"/> Marketing <ArrowUpRight size={14} aria-hidden="true"/></Link>
-     <Link href="/soluzioni/it-infrastructure" className="layer-label bottom-label"><Network size={17} aria-hidden="true"/> Sistemi IT <ArrowUpRight size={14} aria-hidden="true"/></Link>
+     <Link href="/soluzioni/server-e-reti" className="layer-label bottom-label"><Network size={17} aria-hidden="true"/> Server e reti <ArrowUpRight size={14} aria-hidden="true"/></Link>
     </div>
    </div>
   </section>
@@ -62,6 +63,7 @@ export default function Home(){
   </nav>
 
   <ServiceFinder/>
+  <FundingHome/>
 
   <section className="home-section portfolio-section" id="prodotti">
    <div className="container" id="progetti">

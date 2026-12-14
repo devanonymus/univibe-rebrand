@@ -26,3 +26,7 @@ Tenere il file fuori da Git, dai pacchetti di distribuzione e dalle cartelle con
 ## Passaggio e ripristino
 
 Solo dopo i controlli, sostituire il puntamento di www verso Railway con quello fornito per lo spazio Linux da Aruba. Verificare anche la destinazione del dominio senza www, senza modificare posta, record di verifica o nameserver. Evitare il ripristino globale dei DNS. Controllare il passaggio a HTTPS dal pannello Aruba. Ripetere `bash aruba/verifica.sh` senza parametri e provare il sito anche da smartphone. In caso di errore ripristinare il puntamento precedente se ancora funzionante e recuperare i file dal backup locale. Verificare separatamente la disponibilità del servizio precedente prima del cambio.
+
+## Aggiornamento bandi
+
+Le schede si trovano in `src/content/bandi.ts`. Prima di cambiare stato o data, consultare le fonti ufficiali e distinguere gli avvisi per gli intermediari dagli sportelli per le imprese. Il campo `reviewDate` indica la data dell’ultima revisione completa. I primi sette elementi compaiono nella colonna in evidenza. Le schede vengono pubblicate come pagine statiche. Per aggiornare il sito eseguire i test, rigenerare il pacchetto, verificare la sitemap e caricare la nuova versione. Se cambia il numero di URL indicizzabili aggiornare il controllo in `aruba/verifica.sh`.

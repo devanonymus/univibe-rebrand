@@ -4,6 +4,10 @@ import {site} from './config';
 export const hiddenRoutes=new Set(['cerca','privacy-policy','cookie-policy']);
 export const titles:Record<string,string>={
  '':'Software su misura e servizi digitali a Taranto',
+ bandi:'Bandi e incentivi per le imprese a Taranto e in Puglia',
+ 'soluzioni/server-e-reti':'Server e reti aziendali a Taranto',
+ 'soluzioni/sistemi-hardware':'Sistemi hardware e postazioni per aziende',
+ 'soluzioni/it-infrastructure':'Infrastrutture IT, server e assistenza aziendale',
  azienda:'Chi siamo e cosa facciamo a Taranto',
  soluzioni:'Servizi digitali per aziende e professionisti',
  prodotti:'Software gestionali, CRM e piattaforme',
@@ -16,7 +20,7 @@ export const titles:Record<string,string>={
  'soluzioni/privacy-governance':'Consulenza GDPR e DPO esterno per aziende',
  'soluzioni/growth-strategy':'Strategia commerciale e sviluppo delle vendite',
  'soluzioni/formazione-professionale':'Formazione aziendale su AI, privacy e informatica',
- 'soluzioni/it-infrastructure':'Reti, cloud e assistenza informatica aziendale',
+
  'soluzioni/it-consulting':'Consulenza IT e scelta del gestionale',
  'soluzioni/seo-sem':'Consulenza SEO e campagne sulla rete di ricerca',
  'soluzioni/ai-automation':'Automazione dei processi aziendali con AI',

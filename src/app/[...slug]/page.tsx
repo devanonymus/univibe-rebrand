@@ -1,3 +1,4 @@
+import {FundingPage,ExpertiseLinks} from '@/components/funding';
 import type {Metadata} from 'next';
 import {notFound} from 'next/navigation';
 import Link from 'next/link';
@@ -16,7 +17,12 @@ export async function generateMetadata({params}:{params:Promise<{slug:string[]}>
  const page=findPage(path)||topPages.find(p=>p.slug===path);
  return page?seoMetadata(page):{title:'Pagina non trovata',robots:{index:false}};
 }
-export default async function Page({params}:{params:Promise<{slug:string[]}>}){const {slug}=await params,path=slug.join('/');const page=findPage(path);if(page)return <ContentPageView page={page}/>;const top=topPages.find(p=>p.slug===path);if(!top)notFound();
+export default async function Page({params}:{params:Promise<{slug:string[]}>}){const {slug}=await params,path=slug.join('/');const page=findPage(path);if(path==='bandi'||path.startsWith('bandi/')){
+ const current=topPages.find(p=>p.slug===path)||page;
+ if(!current)notFound();
+ return <FundingPage page={page??{...current,eyebrow:'Bandi',sections:[]}}/>;
+}
+if(page)return <ContentPageView page={page}/>;const top=topPages.find(p=>p.slug===path);if(!top)notFound();
 const listings = path==='soluzioni'?divisions.map(d=>({slug:`soluzioni/${d.slug}`,title:d.title,description:d.description,status:''})):path==='prodotti'?products.filter(p=>portfolio.some(t=>t.slug===p.slug)):path==='settori'?sectors.map(([s,t,d])=>({slug:`settori/${s}`,title:t,description:d,status:''})):path==='ventures'?pages.filter(p=>p.slug.startsWith('ventures/')):[];
 return <><StructuredData page={top} trail={[{label:top.title}]}/><section className={path==='contatti'?'page-hero contact-intro':'page-hero'}><div className="container"><Breadcrumbs items={[{label:top.title}]}/><Eyebrow>{path==='insights'?'Idee / Metodo / Prospettive':'Esplora Univibe'}</Eyebrow><h1>{top.title}</h1><p className="page-description">{top.description}</p></div></section><section className="section"><div className="container">
 {listings.length>0&&<div className="listing">{listings.map((p,i)=><Link key={p.slug} href={`/${p.slug}`}><span className="listing-number">{String(i+1).padStart(2,'0')}</span><div><h2>{p.title}</h2><p>{p.description}</p>{p.status&&<span className="status">{p.status}</span>}</div><ArrowUpRight aria-hidden="true"/></Link>)}</div>}
@@ -38,4 +44,4 @@ return <><StructuredData page={top} trail={[{label:top.title}]}/><section classN
 <h2>I tuoi diritti</h2>
 <p>Puoi chiedere accesso, rettifica, cancellazione e limitazione del trattamento, opporti al trattamento e chiedere la portabilità nei casi previsti. Puoi presentare reclamo al Garante per la protezione dei dati personali tramite <a href="https://www.garanteprivacy.it/">garanteprivacy.it</a>.</p><Action href={`mailto:${site.email}`} variant="text">Contatta Univibe</Action></div>}
 {path==='cookie-policy'&&<div className="legal-copy"><h2>Una navigazione essenziale.</h2><p>Il sito non utilizza cookie di profilazione, analytics esterni o pixel pubblicitari. Font e immagini sono serviti dal sito, senza chiamate a Google Fonts o servizi fotografici durante la navigazione.</p><h2>Preferenze salvate sul dispositivo.</h2><p>Il comando “Preferenze cookie” nel piè di pagina consente di salvare in localStorage la scelta relativa alla misurazione facoltativa. Il valore univibe-consent-v2 contiene scelta, versione e data. Puoi cambiarlo dal medesimo comando o eliminarlo cancellando i dati del sito nel browser.</p><h2>Promozione sul software su misura</h2><p>Quando la promozione viene mostrata, il browser salva un indicatore in sessionStorage per evitare di riproporla durante la navigazione nella stessa scheda. L’indicatore non contiene dati di contatto. Se scegli l’offerta, il modulo riporta la promozione nella richiesta di preventivo.</p><h2>Misurazione facoltativa.</h2><p>Con il consenso, l’interfaccia può emettere eventi locali per misurare l’uso delle funzioni. Con la misurazione facoltativa attiva, salviamo in sessionStorage nella scheda corrente la fonte, il canale, la campagna e il gruppo di annunci riconosciuti. Registriamo localmente i clic di contatto. Se il modulo online è attivo, questi riferimenti di campagna accompagnano la richiesta. Disattiva la misurazione nelle preferenze per cancellarli dalla scheda. Non è collegato alcun destinatario esterno. L’eventuale introduzione di servizi analitici o pubblicitari richiederà l’aggiornamento delle informazioni e dei controlli prima dell’attivazione.</p></div>}
-</div></section>{!['contatti','privacy-policy','cookie-policy','cerca'].includes(path)&&<ContactBand/>}</>}
+</div></section>{path==='soluzioni'&&<ExpertiseLinks/>}{!['contatti','privacy-policy','cookie-policy','cerca'].includes(path)&&<ContactBand/>}</>}

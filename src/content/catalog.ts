@@ -50,7 +50,7 @@ export const divisions = [
  },
  {
   slug:'it-infrastructure',short:'Sistemi IT',title:'Consulenza informatica e infrastrutture IT',
-  description:'Progettiamo reti e ambienti di lavoro digitali. Seguiamo la gestione dei sistemi, il cloud, i backup e l’assistenza informatica.',
+  description:'Progettiamo reti aziendali, server e sistemi hardware. Curiamo virtualizzazione, cloud, backup e continuità operativa.',
   items:[
    'Consulenza tecnologica aziendale',
    'Progettazione di reti informatiche',

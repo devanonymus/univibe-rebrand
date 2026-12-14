@@ -21,6 +21,74 @@ export const guides:ContentPage[]=[
 ];
 type Entry=[string,string,string,string];
 export const advice:Record<string,Entry>={
+
+ "soluzioni/server-e-reti": [
+  "Quale altro aspetto valutare?",
+  "Le prestazioni dipendono anche dal collegamento fra postazioni, sedi e archivi.",
+  "soluzioni/reti-aziendali",
+  "Progettazione della rete"
+ ],
+ "soluzioni/sistemi-hardware": [
+  "Quale altro aspetto valutare?",
+  "Prima di ordinare i dispositivi verifica i requisiti della rete e degli archivi condivisi.",
+  "soluzioni/server-e-reti",
+  "Server e archivi condivisi"
+ ],
+ "soluzioni/reti-aziendali": [
+  "Quale altro aspetto valutare?",
+  "Una connessione affidabile richiede server dimensionati per il numero di persone che lavorano insieme.",
+  "soluzioni/server-e-reti",
+  "Server e collegamenti"
+ ],
+ "soluzioni/virtualizzazione": [
+  "Quale altro aspetto valutare?",
+  "Ogni ambiente virtuale ha bisogno di copie indipendenti e tempi di ripristino verificati.",
+  "soluzioni/backup-disaster-recovery",
+  "Protezione degli ambienti virtuali"
+ ],
+ "soluzioni/business-continuity": [
+  "Quale altro aspetto valutare?",
+  "Una procedura alternativa funziona solo se il recupero dei dati è stato provato.",
+  "soluzioni/backup-disaster-recovery",
+  "Ripristino dei sistemi"
+ ],
+ "soluzioni/backup-disaster-recovery": [
+  "Quale altro aspetto valutare?",
+  "Decidi chi continuerà a gestire le richieste mentre vengono ripristinati dati e applicazioni.",
+  "soluzioni/business-continuity",
+  "Continuità operativa"
+ ],
+ "soluzioni/analisi-processi": [
+  "Quale altro aspetto valutare?",
+  "Una volta individuati i passaggi lenti, occorre decidere chi prende in carico le eccezioni.",
+  "soluzioni/modelli-organizzativi",
+  "Ruoli e responsabilità"
+ ],
+ "soluzioni/modelli-organizzativi": [
+  "Quale altro aspetto valutare?",
+  "Prima di modificare i ruoli verifica i passaggi che avvengono davvero fra i reparti.",
+  "soluzioni/analisi-processi",
+  "Analisi dei processi"
+ ],
+ "soluzioni/fabbisogni-innovazione": [
+  "Quale altro aspetto valutare?",
+  "Trasforma le priorità emerse in specifiche da condividere con i fornitori.",
+  "soluzioni/sviluppo-progetti",
+  "Progettazione tecnica"
+ ],
+ "soluzioni/sviluppo-progetti": [
+  "Quale altro aspetto valutare?",
+  "Concorda i criteri di verifica delle consegne prima di avviare i lavori.",
+  "soluzioni/audit-progetti",
+  "Verifica dei risultati"
+ ],
+ "soluzioni/audit-progetti": [
+  "Quale altro aspetto valutare?",
+  "Il collaudo ha più valore se le prove riproducono il lavoro dei reparti coinvolti.",
+  "soluzioni/analisi-processi",
+  "Mappa dei processi"
+ ]
+,
  'soluzioni/digital-engineering':['Come si stima il costo di un gestionale?','Indica utenti, volumi, dati da importare e programmi da collegare. Per un ordine online, ad esempio, ci serve sapere chi può cambiare il prezzo e cosa fare se manca un articolo. Nel preventivo distinguiamo sviluppo iniziale, avvio e assistenza.','insights/costo-software-su-misura','Confronta i costi di sviluppo'],
  'soluzioni/siti-web-e-commerce':['Ti serve un catalogo o un negozio online?','Se il prezzo dipende da misure e personalizzazioni, può bastare un catalogo con richiesta di offerta. Quando i rivenditori riordinano prodotti standard, un’area B2B con listini riservati può ridurre le email e i reinserimenti.','insights/ecommerce-b2b-gestionale','Come collegare ordini e magazzino'],
  'soluzioni/marketing-comunicazione':['Quali contatti arrivano davvero a un preventivo?','Per ogni campagna distinguiamo chi ha compilato il modulo, chi è stato ricontattato e chi ha ricevuto una proposta. Se le richieste sono numerose ma fuori zona, rivediamo prima la località e il messaggio dell’annuncio.','prodotti/serravia','Segui le richieste con Serravia CRM'],

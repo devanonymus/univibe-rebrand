@@ -1,3 +1,204 @@
+import {expertise} from './competencies';
+export const specializedCases:Record<string,Omit<Example,"lead">>={
+ "soluzioni/server-e-reti": {
+  "headline": "Lo stesso archivio da due sedi",
+  "example": "I tecnici consultano versioni diverse dei disegni di una commessa.",
+  "steps": [
+   [
+    "Analisi",
+    "Verifichiamo le dimensioni dei file e le connessioni fra le sedi."
+   ],
+   [
+    "Intervento",
+    "Configuriamo un archivio condiviso con permessi per commessa."
+   ],
+   [
+    "Verifica",
+    "Due tecnici aprono e aggiornano il disegno dalle rispettive sedi."
+   ]
+  ]
+ },
+ "soluzioni/sistemi-hardware": {
+  "headline": "Rinnovo delle postazioni CAD",
+  "example": "Lo studio cresce e le nuove postazioni devono aprire modelli complessi.",
+  "steps": [
+   [
+    "Analisi",
+    "Scegliamo un modello di lavoro reale per confrontare le prestazioni."
+   ],
+   [
+    "Intervento",
+    "Proviamo memoria, scheda grafica e schermi con il software dello studio."
+   ],
+   [
+    "Verifica",
+    "Misuriamo i tempi di apertura prima di confermare la configurazione."
+   ]
+  ]
+ },
+ "soluzioni/reti-aziendali": {
+  "headline": "Wi-Fi fra le corsie di magazzino",
+  "example": "Durante il prelievo alcuni lettori perdono la connessione.",
+  "steps": [
+   [
+    "Analisi",
+    "Seguiamo il tragitto degli addetti e rileviamo i punti senza segnale."
+   ],
+   [
+    "Intervento",
+    "Adeguiamo la posizione degli access point e la copertura tra le corsie."
+   ],
+   [
+    "Verifica",
+    "Simuliamo un giro di prelievo completo verificando le letture sul gestionale."
+   ]
+  ]
+ },
+ "soluzioni/virtualizzazione": {
+  "headline": "Il cambio server senza sorprese",
+  "example": "Un gestionale storico deve funzionare sulla nuova infrastruttura.",
+  "steps": [
+   [
+    "Analisi",
+    "Identifichiamo sistema operativo, licenze e servizi collegati."
+   ],
+   [
+    "Intervento",
+    "Avviamo una copia isolata e predisponiamo il trasferimento."
+   ],
+   [
+    "Verifica",
+    "Il cliente verifica stampa, registrazione e consultazione degli ordini."
+   ]
+  ]
+ },
+ "soluzioni/business-continuity": {
+  "headline": "Accettare ordini durante un fermo",
+  "example": "Un punto vendita deve lavorare anche senza accesso al gestionale.",
+  "steps": [
+   [
+    "Analisi",
+    "Concordiamo quali dati servono per registrare una richiesta."
+   ],
+   [
+    "Intervento",
+    "Prepariamo la procedura temporanea e assegniamo un referente."
+   ],
+   [
+    "Verifica",
+    "Simuliamo il rientro e riconciliamo gli ordini senza duplicati."
+   ]
+  ]
+ },
+ "soluzioni/backup-disaster-recovery": {
+  "headline": "Recuperare una commessa cancellata",
+  "example": "Una cartella condivisa è stata svuotata per errore.",
+  "steps": [
+   [
+    "Analisi",
+    "Individuiamo l’ultima copia utile e le modifiche successive."
+   ],
+   [
+    "Intervento",
+    "Recuperiamo la cartella in un percorso separato per evitare sovrascritture."
+   ],
+   [
+    "Verifica",
+    "Il referente controlla documenti e versioni prima della riapertura."
+   ]
+  ]
+ },
+ "soluzioni/analisi-processi": {
+  "headline": "Ridurre le attese per i preventivi",
+  "example": "Le richieste rimangono in casella per giorni prima della presa in carico.",
+  "steps": [
+   [
+    "Analisi",
+    "Campioniamo le ultime richieste e misuriamo i tempi di risposta."
+   ],
+   [
+    "Intervento",
+    "Assegniamo un referente e rendiamo visibili le scadenze."
+   ],
+   [
+    "Verifica",
+    "Confrontiamo il tempo medio e le richieste inevase dopo un mese."
+   ]
+  ]
+ },
+ "soluzioni/modelli-organizzativi": {
+  "headline": "Una regola chiara per gli sconti",
+  "example": "Ogni offerta scontata resta in attesa della direzione.",
+  "steps": [
+   [
+    "Analisi",
+    "Definiamo con la direzione le soglie per ruolo e tipologia di cliente."
+   ],
+   [
+    "Intervento",
+    "Assegniamo livelli di approvazione e sostituti nel CRM."
+   ],
+   [
+    "Verifica",
+    "Proviamo una vendita ordinaria e una richiesta fuori soglia."
+   ]
+  ]
+ },
+ "soluzioni/fabbisogni-innovazione": {
+  "headline": "Quale reparto digitalizzare per primo?",
+  "example": "Un’impresa deve scegliere tra un CRM e il rinnovo del magazzino.",
+  "steps": [
+   [
+    "Analisi",
+    "Raccogliamo esempi di errori e tempi persi dalle due squadre."
+   ],
+   [
+    "Intervento",
+    "Confrontiamo costi, dipendenze e impatto sul lavoro quotidiano."
+   ],
+   [
+    "Verifica",
+    "Scegliamo una prova pilota e definiamo come misurarne i risultati."
+   ]
+  ]
+ },
+ "soluzioni/sviluppo-progetti": {
+  "headline": "Dall’idea alla prima versione",
+  "example": "Una startup deve stimare il lavoro per una piattaforma di prenotazione.",
+  "steps": [
+   [
+    "Analisi",
+    "Selezioniamo le funzioni indispensabili per la prima prova."
+   ],
+   [
+    "Intervento",
+    "Prepariamo le specifiche e il preventivo per ogni fase."
+   ],
+   [
+    "Verifica",
+    "Facciamo provare un flusso di prenotazione a un gruppo di utenti."
+   ]
+  ]
+ },
+ "soluzioni/audit-progetti": {
+  "headline": "Verificare il nuovo e-commerce",
+  "example": "Un negozio deve accettare la consegna di un portale collegato al magazzino.",
+  "steps": [
+   [
+    "Analisi",
+    "Ricostruiamo le funzioni previste dal contratto e le varianti concordate."
+   ],
+   [
+    "Intervento",
+    "Proviamo un ordine, un reso e un esaurimento di scorte."
+   ],
+   [
+    "Verifica",
+    "Registriamo gli scostamenti e ripetiamo le prove dopo le correzioni."
+   ]
+  ]
+ }
+};
 import {portfolio} from './catalog';
 export type Example = {
   headline:string;
@@ -6,6 +207,7 @@ export type Example = {
   steps:[string,string][];
 };
 export const serviceExamples:Record<string, Example> = {
+ ...Object.fromEntries(expertise.map(p=>[p.slug,{...specializedCases[p.slug],lead:p.description}])),
  'soluzioni/digital-engineering':{
    headline:'Dal sito al gestionale, senza riscrivere gli ordini.',
    lead:'Realizziamo software gestionali, applicazioni web e mobile, CRM ed ERP. Integriamo i sistemi esistenti e automatizziamo le attività ripetitive anche con l’AI.',
@@ -68,7 +270,7 @@ export const serviceExamples:Record<string, Example> = {
  },
  'soluzioni/it-infrastructure':{
    headline:'Apri una nuova sede con la rete già pronta.',
-   lead:'Progettiamo connessioni, Wi-Fi, accessi e backup per uffici, negozi e sedi distribuite. Pianifichiamo gli interventi intorno agli orari di lavoro.',
+   lead:'Progettiamo reti e server, configuriamo l’hardware e curiamo virtualizzazione, backup e continuità operativa. Pianifichiamo gli interventi intorno agli orari di lavoro.',
    example:'Un’impresa deve collegare un secondo punto vendita.',
    steps:[
     ['Sopralluogo','Mappiamo postazioni, copertura e servizi necessari per lavorare dal giorno di apertura.'],

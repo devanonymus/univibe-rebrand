@@ -1,3 +1,4 @@
+import {grantsTitle} from '../content/bandi';
 import {softwarePromo} from './promotion';
 import {pages} from '../content/site';
 
@@ -16,7 +17,7 @@ export function initialRequest(search:string){
  const interest=query.get('interesse')||'';
  const page=pages.find(p=>p.title===interest||p.slug===previous[interest]);
  return {
-   interest:page?.title||'',
+   interest:interest===grantsTitle?grantsTitle:page?.title||'',
    type:type==='collaborazione'?'Collaborazione':
         type==='commerciale'?'Richiesta commerciale':
         type==='prodotto'||page?.kind==='product'||page?.slug==='ventures/dimora'?'Informazioni prodotto':'Consulenza'

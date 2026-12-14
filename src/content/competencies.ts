@@ -1,0 +1,68 @@
+import type {ContentPage} from './site';
+
+export const tech='Infrastrutture IT';
+export const organisation='Consulenza organizzativa';
+export const innovation='Consulenza per l’innovazione';
+const data:[string,string,string,string,string,string,string[]][]=[
+['server-e-reti','Server e reti',tech,
+'Configuriamo server fisici o cloud, archiviazione condivisa e collegamenti tra sedi per dare al personale accesso ai dati di lavoro.',
+'Se il gestionale rallenta quando tutti si collegano, misuriamo i carichi di lavoro, il traffico e i tempi di accesso ai dischi per individuare dove intervenire.',
+'Confrontiamo il costo di mantenere il server in sede con quello di un servizio cloud. Concordiamo quando migrare dati e applicazioni e come tornare al sistema precedente in caso di problemi.',
+['Inventario dei sistemi e delle dipendenze','Configurazione di server e archivi NAS','Migrazione degli utenti e collaudo degli accessi']],
+['sistemi-hardware','Sistemi hardware',tech,
+'Selezioniamo e configuriamo computer, workstation, periferiche e dispositivi di rete in base ai programmi e agli spazi della tua azienda.',
+'Una postazione per la contabilità e una per il disegno tecnico richiedono risorse diverse. Verifichiamo le applicazioni usate, gli accessori da conservare e la durata prevista di ogni dispositivo.',
+'Ti consegniamo una distinta con specifiche, quantità e priorità di sostituzione. Prepariamo una postazione campione e la facciamo provare a chi la userà prima di estendere la configurazione.',
+['PC e workstation per ufficio e progettazione','Monitor, stampanti e periferiche di reparto','Installazione, trasferimento dei dati e inventario']],
+['reti-aziendali','Progettazione reti aziendali',tech,
+'Progettiamo reti LAN e Wi-Fi per uffici, punti vendita e capannoni, con collegamenti tra sedi e accessi dedicati agli ospiti.',
+'Se i terminali perdono il segnale tra le corsie di un magazzino, rileviamo la copertura nei punti di lavoro, il numero di dispositivi e le interferenze lungo i percorsi.',
+'Prepariamo lo schema di rete e il piano delle prese. Al collaudo verifichiamo le applicazioni mentre gli operatori si spostano e documentiamo le prestazioni rilevate.',
+['Sopralluogo e mappa della copertura Wi-Fi','Progettazione del cablaggio, degli switch e degli access point','Reti separate per reparti, ospiti e dispositivi aziendali']],
+['virtualizzazione','Virtualizzazione',tech,
+'Consolidiamo applicazioni e server su macchine virtuali per semplificare aggiornamenti, manutenzione e ripristino degli ambienti.',
+'Un vecchio applicativo può dipendere da un server difficile da sostituire. Prima di spostarlo controlliamo compatibilità, licenze, carichi e collegamenti con le periferiche.',
+'Prepariamo una copia di prova, misuriamo le prestazioni e concordiamo una finestra di migrazione. Verifichiamo insieme che gli utenti riescano a completare le operazioni abituali.',
+['Dimensionamento di memoria, processori e storage','Migrazione da sistemi fisici ad ambienti virtuali','Separazione tra ambienti di prova e produzione']],
+['business-continuity','Business continuity',tech,
+'Prepariamo un piano di continuità operativa per mantenere attive le funzioni essenziali quando un sistema si ferma.',
+'Se il gestionale ordini si blocca per un giorno, quali richieste vanno comunque evase? Mappiamo i servizi indispensabili e individuiamo per ogni reparto persone, strumenti e dati necessari.',
+'Concordiamo il tempo massimo di interruzione e la perdita di dati tollerabile. Proviamo le procedure alternative con il personale e aggiorniamo il piano in base alle difficoltà emerse.',
+['Analisi dell’impatto delle interruzioni','Ruoli, contatti e priorità di ripartenza','Simulazione di un fermo operativo e piano di miglioramento']],
+['backup-disaster-recovery','Backup e disaster recovery',tech,
+'Progettiamo copie di sicurezza e procedure di ripristino per file, database e applicazioni aziendali.',
+'Una copia completata non garantisce che il gestionale torni operativo. Individuiamo le dipendenze tra database, software e documenti e decidiamo in quale ordine recuperarli.',
+'Ripristiniamo un campione di dati in un ambiente separato. Misuriamo il tempo necessario e controlliamo con il reparto interessato che i dati siano integri e utilizzabili.',
+['Piano delle copie locali ed esterne','Verifiche periodiche del ripristino','Procedura di recupero con tempi misurati']],
+['analisi-processi','Analisi dei processi aziendali',organisation,
+'Individuiamo le attività che rallentano ordini, preventivi e consegne. Misuriamo i tempi di attesa e le informazioni inserite più volte.',
+'Seguiamo una pratica reale dal primo contatto alla chiusura. Chiediamo a chi la gestisce dove cerca i dati, quando deve aspettare e quali errori costringono a rifare il lavoro.',
+'Ti consegniamo la mappa del processo attuale e di quello proposto. Per ogni modifica indichiamo il responsabile, lo strumento necessario e il dato da misurare dopo la prova.',
+['Interviste ai referenti di reparto','Mappa dei flussi, delle attese e delle duplicazioni','Priorità di intervento e indicatori di risultato']],
+['modelli-organizzativi','Sviluppo di modelli organizzativi',organisation,
+'Definiamo ruoli, responsabilità e regole di lavoro perché ogni reparto sappia quando intervenire e a chi consegnare una pratica.',
+'Quando un preventivo richiede più approvazioni, un’assenza può bloccare la vendita. Ricostruiamo le soglie decisionali, le eccezioni ricorrenti e le responsabilità effettive.',
+'Costruiamo una matrice delle responsabilità e traduciamo le decisioni in procedure e autorizzazioni nel gestionale. Verifichiamo con il team i casi ordinari e le eccezioni.',
+['Organigramma funzionale e mansioni','Procedure di approvazione e sostituzione','Affiancamento ai responsabili durante l’avvio']],
+['fabbisogni-innovazione','Analisi dei fabbisogni di innovazione',innovation,
+'Confrontiamo obiettivi e strumenti disponibili per capire dove investire in tecnologia e quali interventi affrontare per primi.',
+'Per ridurre i tempi di consegna può essere sufficiente un collegamento tra due programmi. Valutiamo i problemi ricorrenti e il costo delle attività manuali prima di proporre nuovi acquisti.',
+'Ordiniamo gli interventi per impatto, costo e dipendenze. Per ciascuno definiamo una prova con dati misurabili e una prima ipotesi di spesa da valutare anche in relazione ai bandi.',
+['Ricognizione degli strumenti già in uso','Confronto fra integrazione e sostituzione','Piano degli investimenti per priorità']],
+['sviluppo-progetti','Sviluppo di progetti di innovazione',innovation,
+'Trasformiamo un obiettivo di investimento in un progetto tecnico con attività, tempi, preventivi e criteri di collaudo.',
+'Partiamo dalle esigenze degli utenti e dalle condizioni operative. Identifichiamo gli strumenti da integrare, i fornitori coinvolti e i vincoli da considerare prima dell’acquisto.',
+'Prepariamo specifiche confrontabili e un calendario delle consegne. Quando è previsto un incentivo, coordiniamo la descrizione tecnica con i referenti che seguono la domanda.',
+['Requisiti funzionali e tecnici','Piano delle fasi e quadro economico','Prototipo e verifiche di accettazione']],
+['audit-progetti','Audit di progetto',innovation,
+'Confrontiamo le attività realizzate con il progetto approvato e segnaliamo gli scostamenti prima della consegna.',
+'Esaminiamo specifiche, varianti, documenti di consegna e risultati delle prove. Chiediamo ai referenti di mostrare le funzioni che utilizzano nelle attività quotidiane.',
+'Ti consegniamo un rapporto con le verifiche effettuate e le anomalie da risolvere. Se il progetto è finanziato, organizziamo le evidenze tecniche per chi segue la rendicontazione.',
+['Confronto fra requisiti e funzioni disponibili','Registro delle anomalie e delle revisioni','Documentazione tecnica di fine progetto']]
+];
+export const expertise:ContentPage[]=data.map(([slug,title,eyebrow,description,problem,solution,items])=>({
+ slug:'soluzioni/'+slug,title,eyebrow,description,kind:'service',
+ sections:[{title:'Da dove partiamo',text:problem},{title:'Cosa ti consegniamo',text:solution,items}],
+ related:[...data.filter(r=>r[2]===eyebrow && r[0]!==slug).slice(0,2).map(r=>'soluzioni/'+r[0]),'bandi']
+}));
+export const clusters=[tech,organisation,innovation].map(label=>({label,items:expertise.filter(p=>p.eyebrow===label)}));

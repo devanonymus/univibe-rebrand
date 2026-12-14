@@ -1,3 +1,4 @@
+import {ExpertiseLinks} from './funding';
 import {advice} from '@/content/buying';
 import {softwarePromo,promoHref} from '@/lib/promotion';
 import Image from 'next/image';
@@ -83,6 +84,7 @@ export function Offer({page,crumb}:{page:ContentPage;crumb:{label:string;href?:s
     <h3>{last.title}</h3><p>{last.text}</p>
    </div>
   </section>
+  {page.slug==='soluzioni/it-infrastructure'&&<ExpertiseLinks onlyIT/>}
   {info&&<section className="buying-help"><div className="container"><h2>{info[0]}</h2><div><p>{info[1]}</p><Action href={"/"+info[2]} variant="text">{info[3]}</Action></div></div></section>}
   <section className="contact-band" id="contatti"><div className="container">
    <Eyebrow>{page.title}</Eyebrow>
