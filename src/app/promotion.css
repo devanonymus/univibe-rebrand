@@ -1,0 +1,98 @@
+html:has(.software-promo[open]){overflow:hidden}
+.software-promo{
+ padding:0;width:min(910px,calc(100vw - 46px));max-width:100%;
+ max-height:calc(100dvh - 34px);overflow:auto;overscroll-behavior:contain;
+ border-radius:24px;background:white;box-shadow:0 40px 130px #03062760;isolation:isolate
+}
+.software-promo::backdrop{background:#01041f91;backdrop-filter:blur(6px)}
+.promo-inner{display:grid;grid-template-columns:45% 55%;position:relative}
+.promo-art{
+ position:relative;isolation:isolate;overflow:hidden;color:white;container-type:inline-size;
+ background:radial-gradient(ellipse at 10% 70%,#929eff,transparent 58%),radial-gradient(ellipse at 100% 20%,#4953ff,transparent 70%),linear-gradient(160deg,#17168c,#3442f9 52%,#2020b2)
+}
+.promo-art:before,.promo-art:after{content:'';position:absolute;inset:0;pointer-events:none}
+.promo-art:before{background:radial-gradient(#fff6 .85px,transparent 1px) center/16px 16px;mask-image:linear-gradient(148deg,#000,transparent 55%,#000)}
+.promo-art:after{background:linear-gradient(154deg,transparent 42%,#c9eeff38 50%,transparent 50.1%);z-index:-1}
+.promo-value{display:flex;align-items:baseline;justify-content:center;position:absolute;top:11.5%;left:-2%;width:100%;font:700 33cqw/1 Manrope,sans-serif;letter-spacing:-.088em;color:white;text-shadow:0 5px 25px #0f14a834}
+.promo-value small{font-size:.64em;letter-spacing:-.07em;margin-left:.06em}
+.promo-screen{position:absolute;width:105%;top:48%;left:10%;transform:perspective(900px) rotateY(-12deg) rotateZ(-8deg);border-radius:4%;box-shadow:0 0 0 1px #fff9,0 0 0 8px #dce8ff42,0 0 0 9px #f4fbff88,0 24px 45px #13136a60}
+.promo-copy{padding:42px 45px 19px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.promo-close{
+ position:absolute;right:13px;top:13px;display:grid;place-items:center;z-index:2;
+ width:40px;height:40px;border-radius:50%;background:#f1f3f9;color:#151c3c;
+}
+.promo-close:hover{background:#e5e7ee}
+.promo-caption{display:flex;align-items:center;gap:8px;font-size:11px;letter-spacing:.115em;text-transform:uppercase;font-weight:600;color:#3542dd;margin:0 0 16px}
+.promo-copy h2{font-size:clamp(36px,4.27vw,46px);line-height:1.04;font-weight:700;letter-spacing:-.053em;color:#0b1130}
+.promo-copy h2 span{color:#3946ed;white-space:nowrap}
+.promo-copy #software-promo-description{font-size:16px;line-height:1.55;color:#49516a;margin:15px 0 24px;text-wrap:pretty}
+.promo-copy strong{font-weight:600;color:#141939}
+.promo-copy fieldset{width:100%;min-width:0}
+.promo-copy legend{margin-bottom:10px;font-size:14px;font-weight:500;color:#141939}
+.promo-choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.promo-choices button{border:1px solid #d5daea;border-radius:12px;display:flex;align-items:center;gap:10px;min-height:48px;color:#242b4c;font-size:14px;font-weight:500;padding:0 13px}
+.promo-choices svg{color:#3946ed}
+.promo-choices svg:nth-child(2){margin-left:auto}
+.promo-choices button:hover,.promo-choices [aria-pressed=true]{background:#f2f4ff;border-color:#5361ff}
+.promo-choices [aria-pressed=true]{box-shadow:inset 0 0 0 .5px #5361ff;color:#2430be}
+.promo-copy .action{border-radius:40px;min-height:54px;font-size:15px;gap:14px;padding:13px 15px;width:100%;justify-content:center;margin-top:25px;box-shadow:0 7px 18px #3a48f524}
+.promo-skip{font-size:14px;color:#49516a;margin-top:8px;min-height:44px;align-self:center}
+.promo-skip:hover{color:var(--blue);text-decoration:underline;text-underline-offset:4px}
+.software-promo :focus-visible{outline:3px solid #303ed9;outline-offset:3px}
+.promo-close:focus-visible{outline:2px solid #6775dc;outline-offset:1px}
+.promo-confirmation{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:12px;background:#e8edff;color:#182896;margin-bottom:24px;font-size:15px;line-height:1.45;font-weight:500}
+.promo-inline{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}
+.promo-inline .promo-link{color:#2836cc}
+.offer-actions .promo-link{background:#3a48f5;color:#fff}
+@media(min-width:741px) and (max-width:950px){
+ .promo-copy{padding-inline:26px}
+ .promo-copy h2{font-size:4.15vw}
+ .promo-choices button{padding-inline:10px;gap:7px;font-size:13px}
+}
+@media(max-width:740px){
+ .software-promo{width:min(440px,calc(100vw - 28px));border-radius:20px;max-height:calc(100dvh - 24px)}
+ .promo-inner{grid-template-columns:1fr}
+ .promo-art{height:clamp(106px,18dvh,170px)}
+ .promo-value{font-size:18cqw;top:50%;transform:translateY(-54%);left:3%;width:48%}
+ .promo-screen{width:63%;top:29%;left:54%;box-shadow:0 0 0 5px #dce8ff47,0 0 0 6px #f4fbff80,0 12px 23px #13136a66}
+ .promo-close{top:10px;right:10px;width:38px;height:38px;background:white}
+ .promo-copy{padding:23px 22px 9px}
+ .promo-caption{font-size:10px;margin-bottom:9px}
+ .promo-copy h2{font-size:clamp(25px,8.35vw,37px);line-height:1.12}
+ .promo-copy #software-promo-description{font-size:14px;margin:10px 0 17px;line-height:1.5}
+ .promo-copy .action{min-height:50px;padding:10px 8px;gap:10px;font-size:14px;margin-top:18px}
+ .promo-choices{gap:8px}
+ .promo-choices button{padding:0 9px;min-height:44px;gap:7px;font-size:13px;border-radius:10px}
+ .promo-skip{font-size:13px;margin-top:3px}
+}
+@media(max-width:375px){
+ .promo-copy{padding-inline:16px}
+ .promo-choices button{font-size:12px;padding-inline:7px;gap:5px}
+ .promo-choices svg{width:16px}
+ .promo-choices svg:nth-child(2){display:none}
+ .promo-copy .action{font-size:13px}
+}
+@media(max-height:650px){
+ .promo-copy{padding-block:15px 6px}
+ .promo-caption{margin-bottom:5px}
+ .promo-copy #software-promo-description{margin:8px 0 12px}
+ .promo-copy .action{margin-top:14px}
+ .promo-copy legend{margin-bottom:6px}
+}
+@media(max-height:490px) and (min-width:530px){
+ .software-promo{width:min(720px,calc(100vw - 28px))}
+ .promo-inner{grid-template-columns:34% 66%}
+ .promo-art{height:auto}
+ .promo-value{top:10%;left:-2%;transform:none;width:100%;font-size:33cqw}
+ .promo-screen{top:45%;left:10%;width:117%}
+ .promo-copy{padding:14px 21px 5px}
+ .promo-caption{display:none}
+ .promo-copy h2{font-size:26px}
+ .promo-copy #software-promo-description{font-size:13px;line-height:1.4;margin:8px 0}
+ .promo-copy .action{min-height:42px;padding-block:6px;margin-top:12px}
+ .promo-close{width:32px;height:32px;top:6px;right:6px}
+}
+@media(prefers-reduced-motion:no-preference){
+ .software-promo[open]{animation:enter-promo .22s ease-out}
+ @keyframes enter-promo{from{opacity:0;transform:translateY(8px) scale(.99)}to{opacity:1;transform:none}}
+}

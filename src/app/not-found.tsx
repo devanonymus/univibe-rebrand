@@ -1,0 +1,2 @@
+import {Action,Eyebrow} from '@/components/ui';
+export default function NotFound(){return <section className="section container not-found"><Eyebrow>404 / Un’altra direzione</Eyebrow><h1>Questa pagina<br/>non è qui.</h1><p>Puoi tornare alla homepage o cercare nell’ecosistema Univibe.</p><div className="dialog-actions"><Action href="/">Vai alla homepage</Action><Action href="/cerca" variant="outline">Cerca nel sito</Action></div></section>}

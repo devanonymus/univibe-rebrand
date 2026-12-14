@@ -1,29 +1,40 @@
 {
-  "name": "univibe-rebrand",
-  "version": "0.1.0",
-  "private": true,
+  "name": "univibe-web",
+  "version": "1.0.0",
+  "description": "Sito aziendale Univibe Group",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "node server.js",
-    "lint": "eslint"
+    "dev": "next dev --webpack --hostname 127.0.0.1",
+    "build": "next build --webpack",
+    "start": "node scripts/start-local.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "build:railway": "node scripts/railway.mjs build",
+    "start:railway": "node scripts/railway.mjs start"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^24.19.2",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "axe-core": "^4.14.1",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3"
   },
   "dependencies": {
-    "lucide-react": "^1.29.0",
-    "motion": "^13.0.0",
-    "next": "16.3.0",
-    "openai": "^7.4.0",
-    "react": "19.2.8",
-    "react-dom": "19.2.8"
+    "@fontsource/inter": "https://registry.npmjs.org/@fontsource/inter/-/inter-5.3.0.tgz",
+    "@fontsource/manrope": "https://registry.npmjs.org/@fontsource/manrope/-/manrope-5.3.0.tgz",
+    "lucide-react": "https://registry.npmjs.org/lucide-react/-/lucide-react-0.468.0.tgz",
+    "next": "https://registry.npmjs.org/next/-/next-16.4.6.tgz",
+    "react": "https://registry.npmjs.org/react/-/react-19.3.1.tgz",
+    "react-dom": "https://registry.npmjs.org/react-dom/-/react-dom-19.3.1.tgz"
   },
-  "devDependencies": {
-    "@tailwindcss/postcss": "^4",
-    "@types/node": "^20",
-    "@types/react": "^19",
-    "@types/react-dom": "^19",
-    "eslint": "^9",
-    "eslint-config-next": "16.3.0",
-    "tailwindcss": "^4",
-    "typescript": "^5"
-  }
+  "private": true
 }

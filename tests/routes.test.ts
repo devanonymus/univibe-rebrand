@@ -1,0 +1,15 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {pages,topPages} from '../src/content/site';
+import {redirects} from '../src/content/redirects';
+import {POST} from '../src/app/api/contact/route';
+test('all related links and redirects target real pages; slugs are unique',()=>{const slugs=[...pages,...topPages].map(p=>p.slug);const known=new Set(slugs);assert.equal(slugs.length,known.size);for(const p of pages)for(const s of p.related||[])assert.ok(known.has(s),`${p.slug} => ${s}`);for(const [source,destination]of redirects){assert.ok(known.has(destination.slice(1)),source);assert.notEqual(source,destination)}});
+test('each editorial page has unique metadata and meaningful sections',()=>{const descriptions=pages.map(p=>p.description);assert.equal(new Set(descriptions).size,descriptions.length);for(const p of pages){assert.ok(p.sections.length>=2,p.slug);assert.ok(p.sections.every(s=>s.text.length>50),p.slug)}});
+const lead={name:'Test Tecnico',email:'test@example.com',company:'Test',type:'Consulenza',interest:'Digital Engineering',message:'Verifica tecnica locale senza invio a destinatari.',privacy:true,website:'',startedAt:Date.now()-4000};
+const make=(body:unknown,origin='http://localhost:3000',headers={})=>new Request('http://localhost:3000/api/contact',{method:'POST',headers:{origin,'content-type':'application/json',...headers},body:JSON.stringify(body)});
+test('contact endpoint rejects cross-origin requests',async()=>{const r=await POST(make(lead,'https://untrusted.example'));assert.equal(r.status,403)});
+test('contact endpoint rejects oversized request early',async()=>{const r=await POST(make(lead,'http://localhost:3000',{'content-length':'17000'}));assert.equal(r.status,413)});
+test('contact endpoint rejects unsupported media',async()=>{const r=await POST(make(lead,'http://localhost:3000',{'content-type':'text/plain'}));assert.equal(r.status,415)});
+test('contact endpoint rejects invalid fields on the server',async()=>{const r=await POST(make({...lead,email:'invalid'}));assert.equal(r.status,422)});
+test('honeypot is rejected without sending',async()=>{const r=await POST(make({...lead,website:'spam'}));assert.equal(r.status,422)});
+test('unconfigured endpoint returns 503, never a fake success',async()=>{delete process.env.CONTACT_WEBHOOK_URL;delete process.env.CONTACT_WEBHOOK_TOKEN;const r=await POST(make(lead));assert.equal(r.status,503)});

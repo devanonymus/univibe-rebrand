@@ -1,0 +1,11 @@
+import {cpSync,existsSync} from 'node:fs';
+import {resolve} from 'node:path';
+import {pathToFileURL} from 'node:url';
+const root=resolve('.next/standalone');
+const entry=resolve(root,'server.js');
+if(!existsSync(entry))throw Error('Esegui prima npm run build.');
+cpSync('public',resolve(root,'public'),{recursive:true});
+cpSync('.next/static',resolve(root,'.next/static'),{recursive:true});
+process.env.HOSTNAME='127.0.0.1';
+process.env.PORT=process.env.PORT||'3000';
+await import(pathToFileURL(entry).href);
