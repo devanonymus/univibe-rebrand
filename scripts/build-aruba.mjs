@@ -24,7 +24,7 @@ put('out/api/private/.htaccess',"Require all denied\n");
 const rules=[readFileSync('aruba/apache.conf','utf8')];
 for(const [a,b] of redirects){
  if(!existsSync(join(out,b+'.html')))throw Error(b);
- rules.push('RewriteRule ^'+a.slice(1)+'/?$ '+b+' [R=301,L]');
+ rules.push('RewriteRule ^'+a.slice(1)+'/?$ https://www.univibegroup.it'+b+' [R=301,L]');
 }
 rules.push('RewriteRule ^$ index.html [L]');
 const paths=readdirSync(out,{recursive:true}).filter(p=>p.endsWith('.html')&&!['index.html','404.html','_not-found.html'].includes(p));
@@ -33,5 +33,6 @@ for(const file of paths){
  if(!/^[a-z0-9/-]+$/.test(p))throw Error(p);
  rules.push('RewriteRule ^'+p+'/?$ '+file+' [L]');
 }
+rules.push('', 'RewriteCond %{REQUEST_FILENAME} -d', 'RewriteRule ^.+$ - [F,L]');
 put('out/.htaccess',rules.join('\n')+'\n');
 console.log('Pagine',paths.length+1,'Redirect',redirects.length,'Output',out);
