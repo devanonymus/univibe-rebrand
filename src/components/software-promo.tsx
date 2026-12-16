@@ -31,7 +31,7 @@ export function SoftwarePromo(){
    return ()=>window.removeEventListener('univibe:promo',show);
  },[pathname]);
  function dismiss(){ref.current?.close()}
- if(!softwarePromo.active)return null;
+ if(!softwarePromo.active||pathname.replace(/\/$/,'')==='/prodotti/soluzioni-nfc')return null;
  return <dialog ref={ref} className="software-promo" aria-labelledby="software-promo-title"
    aria-describedby="software-promo-description" onClick={e=>{if(e.target===e.currentTarget)dismiss()}}>
    <div className="promo-inner" data-nosnippet="">

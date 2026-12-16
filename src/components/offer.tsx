@@ -1,3 +1,4 @@
+import {Story,Photo,storyFor} from '@/components/story';
 import {ExpertiseLinks} from './funding';
 import {advice} from '@/content/buying';
 import {softwarePromo,promoHref} from '@/lib/promotion';
@@ -48,6 +49,7 @@ export function Offer({page,crumb}:{page:ContentPage;crumb:{label:string;href?:s
  };
  const secondary=links[page.slug];
  const info=advice[page.slug];
+ const detail=storyFor(page.slug)?.detail;
  return <>
   <section className={`offer-head theme-${product?.art||'base'}`}>
     <div className="container">
@@ -63,25 +65,26 @@ export function Offer({page,crumb}:{page:ContentPage;crumb:{label:string;href?:s
         <Action href={contact} variant={page.external?'text':product?.art&&product.art!=='dimora'?'light':'primary'}>{action}</Action>
        </div>
       </div>
-      {service?<section className="example">
+      {service?<Photo {...storyFor(page.slug)} eager/>:product.art?<ProductArt name={product.art}/>:<Image src="/images/architecture.avif" width={870} height={580} alt="" className="plan-art" unoptimized/>}
+     </div>
+    </div>
+  </section>
+  <Story slug={page.slug}>{service&&<section className="example">
         <Eyebrow>Esempio di progetto</Eyebrow>
         <h2>{service.headline}</h2><p className="case-context">{service.example}</p>
         {service.steps.map(([title,text],i)=><details key={title} name="progetto" open={i===0}>
           <summary><span>0{i+1}</span>{title}<Plus size={18} aria-hidden="true"/></summary><p>{text}</p>
         </details>)}
-      </section>:product.art?<ProductArt name={product.art}/>:<Image src="/images/architecture.avif" width={870} height={580} alt="" className="plan-art" unoptimized/>}
-     </div>
-    </div>
-  </section>
+      </section>}</Story>
   <section className="offer-body container">
    <div><Eyebrow>{product?'Il progetto':'Il nostro intervento'}</Eyebrow>
     <h2>{page.sections[0].title}</h2><p>{page.sections[0].text}</p>
     {secondary&&<Action href={secondary[0]} variant="text">{secondary[1]}</Action>}
    </div>
    <div>
-    {list.length>0&&<><h3>{service?'Servizi disponibili':page.status==='In sviluppo'?'Aree di sviluppo':'Funzionalità'}</h3>
+    {list.length>0&&<>{detail?<><h3>{detail[0]}</h3><p>{detail[1]}</p></>:<h3>Servizi disponibili</h3>}
     <ul className="service-items">{list.map(item=><li key={item}><span aria-hidden="true"><ArrowUpRight size={17} className="inline"/></span>{item}</li>)}</ul></>}
-    <h3>{last.title}</h3><p>{last.text}</p>
+    <h3 className="delivery-note">{last.title}</h3><p>{last.text}</p>
    </div>
   </section>
   {page.slug==='soluzioni/it-infrastructure'&&<ExpertiseLinks onlyIT/>}

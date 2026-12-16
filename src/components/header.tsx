@@ -18,13 +18,14 @@ const groups = [
  {title:'Bandi',intro:'Bandi e incentivi per le imprese',links:grants.map(g=>[g.name,'/bandi/'+g.slug])},
 ];
 function CatalogMenu({funding,close}:{funding:boolean;close:()=>void}){
+ const pathname=usePathname();
  function services(i:number){
   const c=clusters[i];
   return <><h3>{c.label}</h3>{c.items.map(p=><Link key={p.slug} href={'/'+p.slug} onClick={close}>{p.title}<ArrowUpRight size={15}/></Link>)}</>
  }
  return <div className="container catalog-menu">
  <div className="catalog-head"><Link className="inline-link" onClick={close} href={funding?'/bandi':'/soluzioni'}>{funding?'Guida ai bandi per l’innovazione':'Tutti i servizi'} <ArrowUpRight size={18}/></Link>
- {funding?<span>Ultima verifica · {reviewDate}</span>:softwarePromo.active&&<Link className="inline-link" href={promoHref} onClick={close}><BadgePercent size={17}/> Software su misura · −{softwarePromo.percent}%</Link>}</div>
+ {funding?<span>Ultima verifica · {reviewDate}</span>:softwarePromo.active&&pathname.replace(/\/$/,'')!=='/prodotti/soluzioni-nfc'&&<Link className="inline-link" href={promoHref} onClick={close}><BadgePercent size={17}/> Software su misura · −{softwarePromo.percent}%</Link>}</div>
  {funding?<div className="catalog-grid grant-menu">{['Bandi in evidenza','Altri bandi'].map((title,i)=><div key={title}><h3>{title}</h3>
  {(i?grants.slice(7):grants.slice(0,7)).map(g=><Link key={g.slug} href={'/bandi/'+g.slug} prefetch={false} onClick={close}>{g.name}<span className="fund-state" data-state={g.state}>{g.state}</span></Link>)}
  {!i&&<Link className="inline-link" href="/bandi#elenco" onClick={close}>Filtra per territorio e stato <ArrowRight size={16}/></Link>}</div>)}</div>:

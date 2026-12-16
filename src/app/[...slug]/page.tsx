@@ -1,3 +1,4 @@
+import {Story} from '@/components/story';
 import {FundingPage,ExpertiseLinks} from '@/components/funding';
 import type {Metadata} from 'next';
 import {notFound} from 'next/navigation';
@@ -24,7 +25,7 @@ export default async function Page({params}:{params:Promise<{slug:string[]}>}){c
 }
 if(page)return <ContentPageView page={page}/>;const top=topPages.find(p=>p.slug===path);if(!top)notFound();
 const listings = path==='soluzioni'?divisions.map(d=>({slug:`soluzioni/${d.slug}`,title:d.title,description:d.description,status:''})):path==='prodotti'?products.filter(p=>portfolio.some(t=>t.slug===p.slug)):path==='settori'?sectors.map(([s,t,d])=>({slug:`settori/${s}`,title:t,description:d,status:''})):path==='ventures'?pages.filter(p=>p.slug.startsWith('ventures/')):[];
-return <><StructuredData page={top} trail={[{label:top.title}]}/><section className={path==='contatti'?'page-hero contact-intro':'page-hero'}><div className="container"><Breadcrumbs items={[{label:top.title}]}/><Eyebrow>{path==='insights'?'Idee / Metodo / Prospettive':'Esplora Univibe'}</Eyebrow><h1>{top.title}</h1><p className="page-description">{top.description}</p></div></section><section className="section"><div className="container">
+return <><StructuredData page={top} trail={[{label:top.title}]}/><section className={path==='contatti'?'page-hero contact-intro':'page-hero'}><div className="container"><Breadcrumbs items={[{label:top.title}]}/><Eyebrow>{path==='insights'?'Idee / Metodo / Prospettive':'Esplora Univibe'}</Eyebrow><h1>{top.title}</h1><p className="page-description">{top.description}</p></div></section><Story slug={path}/><section className="section"><div className="container">
 {listings.length>0&&<div className="listing">{listings.map((p,i)=><Link key={p.slug} href={`/${p.slug}`}><span className="listing-number">{String(i+1).padStart(2,'0')}</span><div><h2>{p.title}</h2><p>{p.description}</p>{p.status&&<span className="status">{p.status}</span>}</div><ArrowUpRight aria-hidden="true"/></Link>)}</div>}
 {path==='prodotti'&&<div className="innovation-link"><Action href="/innovazione" variant="text">Esplora la ricerca e lo sviluppo</Action></div>}
 {(path==='insights'||path==='cerca')&&<SearchDirectory insights={path==='insights'}/>}

@@ -1,0 +1,872 @@
+{
+  "azienda": {
+    "photo": "azienda.webp",
+    "alt": "Confronto fra colleghi al tavolo di progetto",
+    "variant": "",
+    "label": "Da vicino",
+    "title": "Una squadra per il lavoro che attraversa più reparti",
+    "paragraphs": [
+      "Da Crispiano, in provincia di Taranto, affianchiamo imprese, studi professionali e attività commerciali. Spesso il primo contatto riguarda un’esigenza circoscritta, come un sito da rifare. Durante il confronto può emergere che le richieste arrivano già, ma chi risponde non ha il listino aggiornato o non riesce a recuperare l’ultimo preventivo.",
+      "In questi casi riuniamo al tavolo chi si occupa di comunicazione, sviluppo e sistemi informatici. Decidiamo con te quale problema affrontare per primo e quali strumenti conservare. Puoi affidarti a noi per quella singola attività e valutare gli interventi successivi sulla base di ciò che cambia nel lavoro di ogni giorno."
+    ]
+  },
+  "bandi/finanziamento-taranto": {
+    "photo": "vendita.webp",
+    "alt": "Operatore alla postazione di cassa",
+    "variant": " story-reverse",
+    "label": "Ipotesi di lavoro",
+    "title": "Rinnovare il banco senza interrompere le vendite",
+    "paragraphs": [
+      "Verifichiamo i collegamenti fra cassa, lettore, stampante e software di magazzino. Identifichiamo gli accessori riutilizzabili e chiediamo conferma della compatibilità con il nuovo sistema.",
+      "Nel confronto fra preventivi evidenziamo anche la migrazione del catalogo, il tempo di fermo e l’affiancamento al personale. Una vendita e un reso di prova consentono di verificare l’intera postazione."
+    ]
+  },
+  "bandi/investimenti-sostenibili-4-0": {
+    "photo": "produzione.webp",
+    "alt": "Tecnica al lavoro su una linea di produzione",
+    "variant": " story-reverse",
+    "label": "Ipotesi di lavoro",
+    "title": "Documentare il funzionamento dell’impianto consegnato",
+    "paragraphs": [
+      "Raccogliamo le configurazioni applicate durante l’installazione e le confrontiamo con le specifiche iniziali. Evidenziamo le modifiche concordate in corso d’opera e i punti per cui manca un riscontro del fornitore.",
+      "Per ciascuna prova registriamo data, condizioni operative e risultato osservato. Quando sono disponibili misure sui consumi, riportiamo anche il volume di produzione a cui si riferiscono per consentire confronti fra periodi omogenei."
+    ]
+  },
+  "bandi/microprestito-puglia": {
+    "photo": "spese.webp",
+    "alt": "Confronto fra documenti di spesa con una calcolatrice",
+    "variant": " story-reverse",
+    "label": "Ipotesi di lavoro",
+    "title": "Il costo del primo anno di attività",
+    "paragraphs": [
+      "Una postazione acquistata una volta può richiedere software in abbonamento, spazio di archiviazione e assistenza periodica. Prepariamo un calendario delle uscite previste distinguendo gli acquisti dai rinnovi.",
+      "Per ogni offerta verifichiamo numero di utenti, durata dei servizi e interventi compresi. Consegniamo un quadro tecnico da confrontare con il consulente che segue la pratica e le condizioni aggiornate della misura."
+    ]
+  },
+  "bandi/minipia-puglia": {
+    "photo": "magazzino.webp",
+    "alt": "Corsie e aree di smistamento di un magazzino",
+    "variant": " story-reverse",
+    "label": "Ipotesi di lavoro",
+    "title": "Progettare il nuovo magazzino a partire dai percorsi",
+    "paragraphs": [
+      "Seguiamo una consegna dal ricevimento fino all’ubicazione definitiva della merce. Individuiamo dove servono lettori, copertura di rete e un collegamento con il gestionale.",
+      "La planimetria viene affiancata da un elenco delle funzioni richieste per ogni area. Nel piano di collaudo includiamo anche casi meno frequenti, come una confezione danneggiata da separare dalla merce disponibile."
+    ]
+  },
+  "bandi/minipia-taranto": {
+    "photo": "produzione.webp",
+    "alt": "Tecnica al lavoro su una linea di produzione",
+    "variant": " story-reverse",
+    "label": "Ipotesi di lavoro",
+    "title": "Il passaggio di informazioni fra macchina e ufficio",
+    "paragraphs": [
+      "Chiediamo al costruttore un esempio dei dati prodotti a fine lavorazione. Con il responsabile di reparto verifichiamo come associare a ciascun record l’ordine e il materiale utilizzato.",
+      "La specifica di integrazione indica il formato di scambio, gli interventi dei fornitori e le prove da svolgere insieme. Un esempio di produzione interrotta permette di controllare come vengono registrate le quantità parziali."
+    ]
+  },
+  "bandi/minipia-turismo": {
+    "photo": "turismo.webp",
+    "alt": "Struttura ricettiva con piscina",
+    "variant": " story-reverse",
+    "label": "Ipotesi di lavoro",
+    "title": "Dalla prenotazione diretta al banco della reception",
+    "paragraphs": [
+      "Una camera può essere proposta sul sito della struttura e sui portali esterni. Mappiamo quando il calendario si aggiorna, quali informazioni riceve la reception e come vengono registrati i cambi di data.",
+      "Per confrontare le proposte dei fornitori usiamo la stessa prenotazione di prova. Distinguiamo il motore di prenotazione dal collegamento al gestionale, dalle dotazioni della reception e dalla rete destinata agli ospiti."
+    ]
+  },
+  "bandi/nidi-puglia": {
+    "photo": "studio.webp",
+    "alt": "Postazione e tavolo in uno studio professionale",
+    "variant": " story-reverse",
+    "label": "Ipotesi di lavoro",
+    "title": "Uno studio pronto ad accogliere il primo cliente",
+    "paragraphs": [
+      "Ricostruiamo come lo studio riceverà una richiesta, raccoglierà i documenti e fisserà un appuntamento. Le risposte ci aiutano a stimare le postazioni e le licenze effettivamente necessarie.",
+      "Mettiamo a confronto una configurazione iniziale e una che consenta di aggiungere collaboratori. Nei preventivi evidenziamo come varia il costo quando aumenta il numero degli utenti."
+    ]
+  },
+  "bandi/nidi-taranto": {
+    "photo": "negozio.webp",
+    "alt": "Acquisto al banco di un negozio",
+    "variant": " story-reverse",
+    "label": "Ipotesi di lavoro",
+    "title": "La prima giornata nel nuovo punto vendita",
+    "paragraphs": [
+      "Simuliamo l’arrivo della merce, la registrazione di un articolo e la vendita al banco. Il percorso chiarisce quante postazioni servono, dove collocarle e quali dispositivi devono comunicare fra loro.",
+      "Prepariamo una sequenza delle installazioni e separiamo ciò che deve essere pronto per l’apertura dagli acquisti successivi. Per ogni voce chiediamo al fornitore di distinguere fornitura, configurazione e assistenza."
+    ]
+  },
+  "bandi/resto-al-sud-2": {
+    "photo": "impresa.webp",
+    "alt": "Persona al lavoro al computer portatile",
+    "variant": " story-reverse",
+    "label": "Ipotesi di lavoro",
+    "title": "Quanto serve per iniziare a lavorare?",
+    "paragraphs": [
+      "Per un’attività che riceve su appuntamento, confrontiamo la gestione con un’agenda condivisa e quella con un sistema di prenotazione online. Stimiamo il tempo dedicato alle conferme e agli spostamenti.",
+      "Nel piano tecnico separiamo i costi per aprire dalle spese di gestione e dagli ampliamenti futuri. Indichiamo anche come trasferire le prenotazioni se il volume di lavoro richiederà uno strumento diverso."
+    ]
+  },
+  "bandi/reti-taranto": {
+    "photo": "organizzazione.webp",
+    "alt": "Riunione operativa tra i referenti di un progetto",
+    "variant": " story-reverse",
+    "label": "Ipotesi di lavoro",
+    "title": "Lo stesso ordine visto dalle imprese partner",
+    "paragraphs": [
+      "Un’impresa prende l’ordine, una seconda realizza un componente e una terza organizza la consegna. Per evitare codici e date discordanti, definiamo quali informazioni ogni partner produce e quali deve ricevere.",
+      "Costruiamo una prova con una variazione della data richiesta. Per ciascun partner riportiamo il sistema coinvolto, la persona incaricata dell’aggiornamento e l’esito che gli altri devono poter verificare."
+    ]
+  },
+  "bandi/simest-transizione": {
+    "photo": "mercati.webp",
+    "alt": "Veduta notturna della Terra dallo spazio",
+    "variant": " story-reverse",
+    "label": "Ipotesi di lavoro",
+    "title": "Lo stesso catalogo per mercati diversi",
+    "paragraphs": [
+      "Scegliamo un articolo e ricostruiamo come cambiano descrizione, disponibilità e condizioni commerciali fra due mercati. Individuiamo chi aggiorna le traduzioni e da quale archivio provengono i prezzi.",
+      "Una simulazione di ordine permette di verificare cosa vede il distributore e quali informazioni arrivano a chi prepara la spedizione. Distinguiamo l’intervento sulla piattaforma dal lavoro sui contenuti e dalla formazione degli operatori."
+    ]
+  },
+  "bandi/smart-start-italia": {
+    "photo": "software.webp",
+    "alt": "Sviluppatori alle postazioni di lavoro",
+    "variant": " story-reverse",
+    "label": "Ipotesi di lavoro",
+    "title": "Una prima versione da affidare a un utilizzatore",
+    "paragraphs": [
+      "Per un servizio in abbonamento scegliamo l’attività che il primo cliente deve riuscire a completare in autonomia. Disegniamo il percorso dall’accesso fino al risultato e annotiamo le dipendenze da servizi esterni.",
+      "Le funzioni vengono ordinate per fase di sviluppo. Per ogni fase definiamo una prova, il profilo di chi parteciperà e cosa vogliamo imparare dal suo utilizzo prima di investire nella versione successiva."
+    ]
+  },
+  "bandi/tecnonidi-jtf-taranto": {
+    "photo": "componenti.webp",
+    "alt": "Circuiti integrati su una scheda elettronica",
+    "variant": " story-reverse",
+    "label": "Ipotesi di lavoro",
+    "title": "Quale parte del prototipo è già dimostrabile?",
+    "paragraphs": [
+      "Raccogliamo una breve dimostrazione della tecnologia disponibile e identifichiamo il passaggio che richiede ancora sviluppo. Per un sensore industriale, ad esempio, può essere la lettura stabile dei dati in un ambiente produttivo.",
+      "Separiamo la costruzione del dispositivo dal software di raccolta e dalle prove sul campo. Associamo a ogni fase un risultato osservabile e indichiamo quali attività dipendono dalla disponibilità di una sede pilota."
+    ]
+  },
+  "bandi/tecnonidi-puglia": {
+    "photo": "prototipo.webp",
+    "alt": "Interfacce di un progetto digitale sul monitor",
+    "variant": " story-reverse",
+    "label": "Ipotesi di lavoro",
+    "title": "Rendere confrontabile un’idea tecnologica",
+    "paragraphs": [
+      "Prendiamo l’attività che il cliente vorrebbe svolgere con la nuova soluzione e documentiamo come la affronta oggi. Il confronto riguarda passaggi, tempi e vincoli delle alternative disponibili.",
+      "Definiamo poi una prova che faccia emergere la differenza, usando gli stessi dati nei due percorsi. Conserviamo i risultati insieme alle condizioni della prova e alle ipotesi che richiedono ulteriori verifiche."
+    ]
+  },
+  "bandi/trasformazioni-puglia": {
+    "photo": "processi.webp",
+    "alt": "Postazione di lavoro con più schermi",
+    "variant": " story-reverse",
+    "label": "Ipotesi di lavoro",
+    "title": "Misurare la differenza prima di scegliere lo strumento",
+    "paragraphs": [
+      "Per un ufficio amministrativo possiamo prendere un gruppo di pratiche simili e contare quante volte le stesse informazioni vengono riscritte. Annotiamo anche gli errori che richiedono un secondo controllo.",
+      "Ripetiamo l’esercizio sul flusso proposto e specifichiamo quali passaggi restano manuali. Il confronto aiuta a motivare le voci di sviluppo e a individuare i dati da raccogliere dopo l’avvio."
+    ]
+  },
+  "bandi/trasformazioni-taranto": {
+    "photo": "magazzino.webp",
+    "alt": "Corsie e aree di smistamento di un magazzino",
+    "variant": " story-reverse",
+    "label": "Ipotesi di lavoro",
+    "title": "Seguire un lotto dalla linea allo scaffale",
+    "paragraphs": [
+      "Per descrivere il progetto scegliamo un lotto e annotiamo quando la produzione comunica le quantità al magazzino. Registriamo le differenze fra pezzi dichiarati, pezzi accettati e scarti.",
+      "Nel capitolato specifichiamo il dato che il lettore deve registrare e il documento che il gestionale deve aggiornare. Una prova con un lotto consegnato in due momenti permette di controllare l’allineamento dei reparti."
+    ]
+  },
+  "bandi/zes-unica": {
+    "photo": "cantiere.webp",
+    "alt": "Tecnici che osservano l’avanzamento di un cantiere",
+    "variant": " story-reverse",
+    "label": "Ipotesi di lavoro",
+    "title": "Ricollegare ogni bene ai documenti del progetto",
+    "paragraphs": [
+      "Per una sede con più installazioni può essere difficile capire a quale macchina si riferisca un documento di consegna. Prepariamo una scheda con modello, identificativo, ubicazione e riferimento all’ordine.",
+      "Raccogliamo le eventuali differenze tra quanto previsto e quanto installato. Le segnaliamo al consulente insieme ai documenti disponibili affinché possa svolgere le valutazioni di propria competenza."
+    ]
+  },
+  "bandi": {
+    "photo": "progetto.webp",
+    "alt": "Revisione del piano di lavoro con i documenti del progetto",
+    "variant": " story-reverse",
+    "label": "Preparare la domanda",
+    "title": "Dal preventivo del fornitore alla descrizione del progetto",
+    "paragraphs": [
+      "Una voce come “acquisto di un gestionale” lascia aperte molte domande. Quale reparto lo utilizzerà? Quali attività cambieranno? Come si potrà verificare il lavoro svolto? Partiamo dal processo attuale e descriviamo cosa farà il personale una volta installata la soluzione. Dividiamo il progetto in attività che si possano riconoscere anche nei preventivi.",
+      "Per ogni fornitore distinguiamo forniture, configurazione, integrazioni, formazione e canoni. Affianchiamo a ciascuna voce una consegna verificabile, come un’importazione di prova o il verbale di collaudo di una postazione. Puoi così confrontarti con chi segue la pratica partendo da un quadro tecnico preciso. Per requisiti, scadenze e ammissibilità delle spese consulta sempre il testo aggiornato della misura."
+    ]
+  },
+  "carriere": {
+    "photo": "carriere.webp",
+    "alt": "Confronto fra tre persone in ufficio",
+    "variant": "",
+    "label": "Da vicino",
+    "title": "Raccontaci una scelta che hai fatto",
+    "paragraphs": [
+      "Puoi partire da un progetto piccolo. Spiegaci quale parte hai seguito personalmente, quale vincolo ha influenzato il lavoro e cosa hai cambiato dopo aver ricevuto un riscontro. Anche un esempio di studio o di ricerca può raccontare bene il tuo metodo.",
+      "Se il materiale appartiene a un cliente, descrivi il problema in forma anonima. Un collegamento a un lavoro che puoi condividere e qualche riga sul ruolo che ti interessa ci aiutano a capire in quale area approfondire la conoscenza."
+    ]
+  },
+  "consulenza/trasformazione-digitale": {
+    "photo": "produzione.webp",
+    "alt": "Tecnica al lavoro su una linea di produzione",
+    "variant": "",
+    "label": "Da vicino",
+    "title": "Il primo reparto in cui provare il cambiamento",
+    "paragraphs": [
+      "Un processo che funziona in una sede piccola può incepparsi dove più persone modificano la stessa pratica. Scegliamo un gruppo di lavoro che rappresenti le condizioni reali e abbia il tempo di dare un riscontro. Raccogliamo alcuni esempi prima di cambiare programma.",
+      "Durante la prova seguiamo la stessa attività con il nuovo metodo e annotiamo quali passaggi richiedono ancora assistenza. Prima di coinvolgere le altre sedi prepariamo le istruzioni, assegniamo un referente e stimiamo le ore necessarie a trasferire gli archivi."
+    ]
+  },
+  "consulenza": {
+    "photo": "consulenza.webp",
+    "alt": "Due persone esaminano le schermate di un software",
+    "variant": "",
+    "label": "Da vicino",
+    "title": "Cosa portare al primo incontro",
+    "paragraphs": [
+      "Scegli un episodio recente in cui un’attività ha richiesto più tempo del previsto. Porta un esempio senza dati riservati, indica gli strumenti coinvolti e racconta come avete risolto il problema. È utile sapere se accade una volta al mese o decine di volte al giorno.",
+      "Ricostruiamo insieme i passaggi e valutiamo se basta configurare meglio uno strumento esistente, formare il personale o progettare una nuova funzione. Per i punti ancora incerti definiamo una verifica, chi deve partecipare e quale decisione potrà essere presa una volta conclusa."
+    ]
+  },
+  "ecosistema": {
+    "photo": "ecosistema.webp",
+    "alt": "Sala riunioni affacciata sugli uffici",
+    "variant": " story-reverse",
+    "label": "Orientarsi nella scelta",
+    "title": "Come si collegano i servizi e i prodotti Univibe",
+    "paragraphs": [
+      "Un’impresa può partire da una campagna pubblicitaria e avere poi bisogno di un sistema per seguire le richieste. Se il passaggio riguarda la gestione delle trattative valutiamo Serravia. Se coinvolge listini e regole di produzione specifiche, approfondiamo le integrazioni necessarie.",
+      "In quest’area trovi sia le piattaforme sia le competenze con cui possiamo adattare gli strumenti alla tua organizzazione. Le schede distinguono i prodotti disponibili dai progetti in fase di studio."
+    ]
+  },
+  "index": {
+    "photo": "collaborazione.webp",
+    "alt": "Gruppo di lavoro che confronta i dati sui portatili",
+    "variant": " home-story",
+    "label": "Come possiamo aiutarti",
+    "title": "Un preventivo comincia molto prima del prezzo.",
+    "paragraphs": [
+      "Un cliente arriva da un annuncio, guarda i tuoi lavori e chiede un preventivo. Quando lo richiami, sai già quale prodotto gli interessa? Se la risposta è in una casella di posta che solo un collega può aprire, il primo intervento utile è proprio lì.",
+      "In Univibe Group progettiamo il percorso insieme a chi vende e a chi consegna. Colleghiamo il modulo del sito al CRM, assegniamo la richiesta e facciamo arrivare al reparto tecnico i dati che servono per preparare l’offerta. Così puoi seguire una trattativa dal primo clic fino all’ordine e capire quali campagne generano lavoro."
+    ]
+  },
+  "innovazione/netaudit-pro": {
+    "photo": "rete.webp",
+    "alt": "Cavi di rete su un pannello di connessione numerato",
+    "variant": "",
+    "label": "Da vicino",
+    "title": "Dal sopralluogo alla consegna del rapporto",
+    "paragraphs": [
+      "Un tecnico fotografa un armadio di rete e annota i collegamenti. Al rientro deve ricostruire quale annotazione appartiene a ciascun apparato. È uno dei passaggi che stiamo studiando per NetAudit Pro.",
+      "Il confronto con chi svolge le verifiche serve a capire quali dati raccogliere sul posto e quali completare in ufficio. Un secondo punto di ricerca riguarda il confronto tra visite successive e la leggibilità del rapporto per chi gestisce la sede."
+    ]
+  },
+  "innovazione": {
+    "photo": "componenti.webp",
+    "alt": "Circuiti integrati su una scheda elettronica",
+    "variant": "",
+    "label": "Da vicino",
+    "title": "Quale ipotesi merita un prototipo?",
+    "paragraphs": [
+      "Raccogliamo le difficoltà che si ripetono in progetti diversi e scegliamo un’attività abbastanza circoscritta da poter essere provata. Una proposta per organizzare le verifiche di rete, ad esempio, parte dai dati che il tecnico deve annotare durante il sopralluogo.",
+      "Prepariamo una dimostrazione e osserviamo dove chi la prova torna ai propri strumenti abituali. Quel momento aiuta a distinguere una funzione mancante da un problema nel modo in cui è stato progettato il percorso."
+    ]
+  },
+  "insights/ai-progetto-pilota": {
+    "photo": "sviluppo.webp",
+    "alt": "Righe di codice viste da vicino",
+    "variant": "",
+    "label": "Una prova da fare",
+    "title": "Quanto costa correggere una risposta quasi giusta?",
+    "paragraphs": [
+      "Un testo ben scritto può contenere un codice articolo sbagliato o una data superata. Durante la prova misura anche il tempo necessario a riaprire i documenti originali per verificare questi dettagli.",
+      "Annota quali errori sono immediatamente visibili e quali richiedono competenza specialistica. Se pochi campi assorbono gran parte della revisione, valuta di recuperarli direttamente dal gestionale."
+    ]
+  },
+  "insights/costo-software-su-misura": {
+    "photo": "codice.webp",
+    "alt": "Editor di codice su uno schermo",
+    "variant": "",
+    "label": "Una prova da fare",
+    "title": "Metti alla prova il costo di una modifica",
+    "paragraphs": [
+      "Immagina che dopo tre mesi un cliente importante chieda di ricevere una conferma d’ordine in un formato diverso. Chiedi ai fornitori come affronterebbero la richiesta e se l’intervento ricadrebbe nella manutenzione o nello sviluppo aggiuntivo.",
+      "Il confronto è utile anche senza una stima precisa. Sapere chi raccoglie la richiesta, chi la prova e come viene consegnata la modifica ti aiuta a valutare il lavoro che rimarrà a carico del tuo team."
+    ]
+  },
+  "insights/crm-relazioni-commerciali": {
+    "photo": "trattative.webp",
+    "alt": "Due colleghi esaminano insieme un documento sul portatile",
+    "variant": "",
+    "label": "Una prova da fare",
+    "title": "Quando una trattativa si può considerare ferma",
+    "paragraphs": [
+      "Un preventivo senza risposta da dieci giorni può richiedere un sollecito oppure essere in attesa di una riunione già fissata. Se la scheda contiene solo la data dell’ultimo contatto, le due situazioni sembrano identiche.",
+      "Alla prossima riunione seleziona alcune opportunità aperte e verifica se un collega sa indicare il prossimo passo senza chiedere spiegazioni al venditore. Usa i casi dubbi per semplificare le fasi del CRM."
+    ]
+  },
+  "insights/ecommerce-b2b-gestionale": {
+    "photo": "magazzino.webp",
+    "alt": "Corsie e aree di smistamento di un magazzino",
+    "variant": "",
+    "label": "Una prova da fare",
+    "title": "Prova anche un ordine lasciato in sospeso",
+    "paragraphs": [
+      "Un rivenditore salva il carrello venerdì e lo riapre lunedì, quando è già valido un nuovo listino. Prima della conferma deve poter capire quale prezzo verrà applicato e se gli articoli sono ancora disponibili.",
+      "Ripeti la prova con un articolo eliminato dal catalogo. Confronta la conferma ricevuta dal cliente con le righe importate nel gestionale e controlla che il commerciale possa ricostruire la variazione."
+    ]
+  },
+  "insights/trasformazione-digitale-processi": {
+    "photo": "processi.webp",
+    "alt": "Postazione di lavoro con più schermi",
+    "variant": "",
+    "label": "Una prova da fare",
+    "title": "Il passaggio che manca sulla carta",
+    "paragraphs": [
+      "Chiedi a due colleghi di descrivere separatamente quando una pratica è pronta per il reparto successivo. Se il primo risponde “quando invio la mail” e il secondo “quando ho ricevuto gli allegati”, hai individuato un’attesa da misurare.",
+      "Per una settimana annota entrambe le ore su un campione di pratiche. La distanza fra i due eventi ti aiuta a capire se conviene intervenire sulla raccolta dei dati o sulla presa in carico."
+    ]
+  },
+  "insights": {
+    "photo": "guide.webp",
+    "alt": "Tavoli di lavoro in uno studio luminoso",
+    "variant": " story-reverse",
+    "label": "Orientarsi nella scelta",
+    "title": "Come usare queste guide in una riunione",
+    "paragraphs": [
+      "Scegli una guida partendo dalla decisione che devi prendere, per esempio se acquistare un gestionale o collegare meglio quello che hai. Prima della riunione chiedi a chi usa il programma di portare un esempio di lavoro rallentato o ripetuto.",
+      "Confronta l’esempio con i passaggi proposti nell’articolo e annota quali dati ti mancano. Puoi usare le domande rimaste aperte per chiedere ai fornitori preventivi più facili da confrontare."
+    ]
+  },
+  "metodo": {
+    "photo": "metodo.webp",
+    "alt": "Schemi e appunti per organizzare le fasi di un progetto",
+    "variant": "",
+    "label": "Da vicino",
+    "title": "Una prova concordata prima di partire",
+    "paragraphs": [
+      "Se l’obiettivo è ridurre il tempo che passa tra ordine e consegna, iniziamo scegliendo un ordine abbastanza comune da poter essere ripetuto. Registriamo i passaggi e ci accordiamo su come misurare il risultato. Una prova credibile include anche ciò che succede quando manca un dato o cambia la disponibilità.",
+      "Alla prima dimostrazione lasciamo la tastiera a chi farà quel lavoro ogni giorno. Le difficoltà che emergono diventano correzioni da discutere insieme. Prima dell’avvio distinguiamo i punti da risolvere subito dalle richieste che possono attendere una fase successiva."
+    ]
+  },
+  "partnership": {
+    "photo": "partnership.webp",
+    "alt": "Stretta di mano durante un incontro di lavoro",
+    "variant": "",
+    "label": "Da vicino",
+    "title": "Un primo incarico da progettare insieme",
+    "paragraphs": [
+      "Possiamo affiancare uno studio di consulenza che sta preparando un progetto digitale o un’agenzia che ha bisogno di collegare un sito al gestionale del cliente. Partiamo da un incarico circoscritto per capire come si incontrano le rispettive competenze.",
+      "Nel primo confronto definiamo chi raccoglie i requisiti, chi dialoga con il cliente e chi approva le consegne. Concordiamo anche come gestire l’assistenza, in modo che il cliente sappia a chi rivolgersi dopo l’avvio."
+    ]
+  },
+  "prodotti/planvibe": {
+    "photo": "studio.webp",
+    "alt": "Postazione e tavolo in uno studio professionale",
+    "variant": "",
+    "label": "Il progetto",
+    "title": "Rendere visibili le dipendenze fra attività",
+    "paragraphs": [
+      "Un lancio commerciale può slittare anche quando il sito è pronto. Basta che manchino le fotografie definitive o l’approvazione del listino. È uno dei problemi di pianificazione che ci interessa comprendere attraverso Planvibe, un progetto ancora in fase di definizione.",
+      "Se vuoi contribuire al confronto, raccontaci come assegni oggi le scadenze e quale informazione manca più spesso durante una riunione. Un esempio utile è una consegna che ha richiesto la collaborazione di più reparti. Ci interessa capire in quale momento sarebbe stato possibile anticipare il ritardo."
+    ]
+  },
+  "prodotti/salon-pro": {
+    "photo": "salone.webp",
+    "alt": "Poltrone e postazioni di un salone di acconciatura",
+    "variant": "",
+    "label": "Un esempio di utilizzo",
+    "title": "Cosa cambia quando un appuntamento si sposta",
+    "paragraphs": [
+      "Una cliente anticipa il colore e aggiunge un trattamento. Prima di confermare il nuovo orario, la reception deve capire quanto durerà il servizio e chi potrà seguirla. Tenere agenda e scheda cliente nello stesso gestionale aiuta chi risponde al telefono a ricostruire la visita senza interrompere chi sta lavorando.",
+      "Alla cassa, il team registra i servizi svolti e gli eventuali prodotti acquistati. Lo storico diventa utile al ritorno della cliente, anche quando la accoglie un collega diverso. In una dimostrazione possiamo ripercorrere una giornata tipo del tuo salone, dalla prima prenotazione al controllo delle vendite e delle scorte."
+    ],
+    "detail": [
+      "La gestione del salone",
+      "Dal lavoro alla reception alla gestione dei prodotti, la squadra può usare lo stesso strumento."
+    ]
+  },
+  "prodotti/serravia": {
+    "photo": "report.webp",
+    "alt": "Rapporto con grafici e indicatori su un computer portatile",
+    "variant": "",
+    "label": "Un esempio di utilizzo",
+    "title": "Un lunedì mattina con le trattative in ordine",
+    "paragraphs": [
+      "Durante la riunione commerciale, il punto più utile spesso è capire perché un preventivo è ancora aperto. Il cliente aspetta una variante? Ha chiesto di essere richiamato dopo un sopralluogo? In Serravia il team segue il contatto e la trattativa mantenendo il contesto delle conversazioni e della prossima attività.",
+      "Per mostrarti come potrebbe funzionare nella tua azienda partiamo da due percorsi, una richiesta arrivata da una campagna e un cliente che torna per un secondo acquisto. Definiamo insieme i passaggi che indicano un vero avanzamento. In questo modo chi coordina le vendite può distinguere i contatti iniziali dalle opportunità su cui intervenire."
+    ],
+    "detail": [
+      "Vendite e campagne",
+      "Dalla prima richiesta alla chiusura, il team può seguire l’evoluzione di ogni opportunità commerciale."
+    ]
+  },
+  "prodotti/uviq": {
+    "photo": "creativita.webp",
+    "alt": "Lavorazione di un’immagine con una penna digitale",
+    "variant": "",
+    "label": "Il progetto",
+    "title": "Dare continuità al lavoro di una piccola squadra marketing",
+    "paragraphs": [
+      "Fra una riunione e la pubblicazione di un contenuto si perdono facilmente la motivazione di una scelta e le indicazioni ricevute dal cliente. Con UVIQ stiamo esplorando come organizzare il materiale di partenza, le proposte generate con l’intelligenza artificiale e le revisioni di chi conosce il marchio.",
+      "Un caso che ci interessa è il lancio di un nuovo servizio. Vorremmo permettere a chi prepara i testi di distinguere le informazioni confermate dalle ipotesi e di riportare le correzioni sui diversi formati. Il progetto è in sviluppo e il confronto con le imprese serve a definire quali passaggi affrontare per primi."
+    ],
+    "detail": [
+      "Le aree di ricerca e sviluppo.",
+      "Le funzionalità descritte rappresentano la direzione del progetto, non una disponibilità commerciale già confermata."
+    ]
+  },
+  "prodotti": {
+    "photo": "piattaforme.webp",
+    "alt": "Computer portatile illuminato su fondo scuro",
+    "variant": " story-reverse",
+    "label": "Orientarsi nella scelta",
+    "title": "Scegli una giornata tipo e usala per valutare il software",
+    "paragraphs": [
+      "Prepara un esempio che puoi ripetere dall’inizio alla fine. Per un commerciale potrebbe essere la gestione di una nuova richiesta fino al secondo contatto. In salone potrebbe essere lo spostamento di una prenotazione con più trattamenti, seguito dalla vendita di un prodotto.",
+      "Nella scelta contano anche le informazioni che devi recuperare il giorno dopo. Chi può vedere cosa è successo? Quale passaggio richiede ancora una trascrizione? Durante il confronto verifichiamo la copertura di queste attività e ti segnaliamo gli eventuali adattamenti necessari."
+    ]
+  },
+  "progetti": {
+    "photo": "prototipo.webp",
+    "alt": "Interfacce di un progetto digitale sul monitor",
+    "variant": "",
+    "label": "Da vicino",
+    "title": "Scegli un percorso da vedere in funzione",
+    "paragraphs": [
+      "Per valutare una soluzione commerciale è utile seguire la stessa richiesta in momenti diversi. All’arrivo serve sapere chi risponde, dopo l’offerta conta la prossima scadenza e a fine mese interessa il canale da cui è arrivata la vendita.",
+      "Partendo dal tuo esempio possiamo indicarti quale prodotto approfondire, quali parti richiedono personalizzazione e quali sono ancora in sviluppo. Per una dimostrazione bastano dati inventati e una sequenza di azioni da provare."
+    ]
+  },
+  "settori/beauty-wellness": {
+    "photo": "salone.webp",
+    "alt": "Poltrone e postazioni di un salone di acconciatura",
+    "variant": "",
+    "label": "Il lavoro quotidiano",
+    "title": "Un’agenda che tiene conto anche dei tempi di posa",
+    "paragraphs": [
+      "Durante un trattamento una cabina o una postazione può restare occupata anche quando l’operatore è libero. Ricostruiamo i tempi dei servizi più richiesti e i punti in cui si creano attese, partendo da una giornata con prenotazioni ravvicinate.",
+      "Valutiamo poi come organizzare il passaggio fra accoglienza e cassa. Una modifica dell’ultimo minuto deve essere comprensibile a chi chiude il conto e a chi proporrà l’appuntamento successivo. Possiamo mostrarti questo percorso con Salon Pro."
+    ]
+  },
+  "settori/edilizia-immobiliare": {
+    "photo": "cantiere.webp",
+    "alt": "Tecnici che osservano l’avanzamento di un cantiere",
+    "variant": "",
+    "label": "Il lavoro quotidiano",
+    "title": "Dal sopralluogo alla revisione del preventivo",
+    "paragraphs": [
+      "Quando una famiglia chiede un secondo preventivo per lo stesso immobile, recuperare fotografie e misure può richiedere più tempo del ricalcolo. Organizziamo i rilievi per cantiere e ambiente, distinguendo le prime ipotesi dai dati confermati sul posto.",
+      "Il tecnico può consegnare al commerciale una pratica con le voci ancora da decidere. Quando cambia una finitura, la nuova proposta conserva il riferimento a quella precedente. In questo modo chi prepara l’ordine sa quale versione è stata accettata."
+    ]
+  },
+  "settori/food-hospitality": {
+    "photo": "ristorazione.webp",
+    "alt": "Sala di un ristorante prima del servizio",
+    "variant": "",
+    "label": "Il lavoro quotidiano",
+    "title": "Dalla richiesta di un gruppo alla conferma del servizio",
+    "paragraphs": [
+      "Per una cena privata arrivano una data indicativa, un numero di ospiti e diverse richieste sul menu. Progettiamo il modulo in modo che chi risponde possa valutare subito la disponibilità e individuare gli elementi necessari a preparare l’offerta.",
+      "Una volta confermata la prenotazione, le variazioni devono raggiungere chi organizza sala e cucina. Stabiliamo quali dettagli trasferire e come rendere riconoscibile l’ultima modifica. Per chi vende anche online teniamo separati gli ordini da spedire dalle richieste legate all’evento."
+    ]
+  },
+  "settori/formazione": {
+    "photo": "lezione.webp",
+    "alt": "Partecipanti a una sessione di apprendimento con un portatile",
+    "variant": "",
+    "label": "Il lavoro quotidiano",
+    "title": "Seguire lo stesso corso in edizioni diverse",
+    "paragraphs": [
+      "Un iscritto cambia turno di lavoro e deve recuperare una lezione in un’altra classe. La segreteria ha bisogno di distinguere le attività già completate da quelle da ripetere. Disegniamo il percorso partendo dall’iscrizione e dai registri che i docenti compilano ogni giorno.",
+      "Verifichiamo come assegnare i materiali della nuova edizione mantenendo lo storico del partecipante. Prima di avviare la piattaforma proviamo il percorso con i tre punti di vista di studente, docente e segreteria."
+    ]
+  },
+  "settori/industria-manifattura": {
+    "photo": "produzione.webp",
+    "alt": "Tecnica al lavoro su una linea di produzione",
+    "variant": "",
+    "label": "Il lavoro quotidiano",
+    "title": "Una variante quando la produzione è già partita",
+    "paragraphs": [
+      "Un cliente modifica la finitura di una parte dell’ordine. Il reparto acquisti deve sapere quali materiali sono già arrivati, mentre la produzione ha bisogno del disegno corretto. Insieme ricostruiamo il viaggio della variante fra ufficio tecnico, reparto e magazzino.",
+      "Possiamo collegare ogni revisione ai lotti interessati e lasciare in evidenza ciò che attende conferma. Per provare il flusso usiamo una commessa con una consegna parziale e controlliamo che il documento di uscita corrisponda ai pezzi effettivamente pronti."
+    ]
+  },
+  "settori/retail-commercio": {
+    "photo": "negozio.webp",
+    "alt": "Acquisto al banco di un negozio",
+    "variant": "",
+    "label": "Il lavoro quotidiano",
+    "title": "Quando l’ultimo pezzo è in vetrina e sul sito",
+    "paragraphs": [
+      "Un cliente ordina online mentre un altro è alla cassa. La disponibilità dipende da quando il negozio considera un articolo impegnato e da come tratta i pagamenti in attesa. Definiamo queste regole prima di collegare catalogo, magazzino e punto vendita.",
+      "Proviamo anche il ritiro in sede. Chi prepara l’articolo deve riconoscere la prenotazione e sapere dopo quanto tempo rimettere il prodotto in vendita. Un reso permette di verificare che la quantità torni disponibile nella sede giusta."
+    ]
+  },
+  "settori/sanita": {
+    "photo": "ambulatorio.webp",
+    "alt": "Ambiente sanitario con postazione e apparecchiature",
+    "variant": "",
+    "label": "Il lavoro quotidiano",
+    "title": "Un’agenda condivisa fra segreteria e professionisti",
+    "paragraphs": [
+      "Una persona telefona per spostare un appuntamento. La segreteria deve trovare una fascia compatibile con la disponibilità della sala e del professionista. Per progettare questo passaggio usiamo prenotazioni fittizie e separiamo le informazioni organizzative da quelle cliniche.",
+      "Con i referenti della struttura definiamo quali ruoli intervengono nella prenotazione, quali informazioni possono consultare e cosa deve comparire nelle comunicazioni. Proviamo situazioni come una sostituzione del professionista o la chiusura temporanea di una sala."
+    ]
+  },
+  "settori/servizi-professionali": {
+    "photo": "pratiche.webp",
+    "alt": "Controllo dei documenti di una pratica",
+    "variant": "",
+    "label": "Il lavoro quotidiano",
+    "title": "Una pratica che resta leggibile anche in assenza del referente",
+    "paragraphs": [
+      "Un cliente invia un allegato il giorno prima di una scadenza. La persona che segue la pratica è fuori sede e un collega deve capire se il documento completa la raccolta. Definiamo uno spazio in cui trovare la versione ricevuta e le richieste ancora aperte.",
+      "Con lo studio concordiamo chi può validare l’allegato e quando avvisare il cliente. La verifica finale consiste nell’affidare una pratica di prova a un secondo operatore e controllare se riesce a completarla usando solo le informazioni disponibili."
+    ]
+  },
+  "settori": {
+    "photo": "produzione.webp",
+    "alt": "Tecnica al lavoro su una linea di produzione",
+    "variant": " story-reverse",
+    "label": "Orientarsi nella scelta",
+    "title": "Lo stesso strumento assume ruoli diversi",
+    "paragraphs": [
+      "Per un’impresa edile il cliente può avere più cantieri aperti. In uno studio professionale lo stesso cliente può affidare pratiche con scadenze diverse. Una scheda anagrafica da sola dice poco su quale lavoro richieda attenzione oggi.",
+      "Progettiamo la struttura delle informazioni intorno alla commessa, alla pratica o all’appuntamento. Scegli il settore che si avvicina al tuo per vedere quali passaggi possiamo collegare e quali domande conviene affrontare prima di scegliere una piattaforma."
+    ]
+  },
+  "soluzioni/ai-automation": {
+    "photo": "automazione.webp",
+    "alt": "Schermata con istruzioni di un programma",
+    "variant": " story-case",
+    "label": "Il nostro approccio",
+    "title": "Quali decisioni lasciare a chi conosce il cliente",
+    "paragraphs": [
+      "Una casella commerciale riceve richieste di preventivo, modifiche agli ordini e messaggi di assistenza. Prima di introdurre un modello di intelligenza artificiale, separiamo ciò che una regola semplice sa già riconoscere dai casi in cui serve interpretare il testo. Se il messaggio è ambiguo, l’operatore deve poter leggere l’originale e correggere la proposta.",
+      "Per la prova prepariamo un insieme di richieste prive di dati identificativi e concordiamo con il team la destinazione corretta di ciascuna. Contiamo le assegnazioni errate per categoria e misuriamo quanto tempo richiede verificarle. Se la revisione pesa più dello smistamento manuale, restringiamo l’automazione ai casi in cui è davvero utile."
+    ],
+    "detail": [
+      "Intelligenza collegata al contesto.",
+      "Progettiamo workflow che utilizzano dati e strumenti autorizzati. Test, gestione degli errori e possibilità di intervento fanno parte del percorso."
+    ]
+  },
+  "soluzioni/analisi-processi": {
+    "photo": "processi.webp",
+    "alt": "Postazione di lavoro con più schermi",
+    "variant": " story-case",
+    "label": "Il nostro approccio",
+    "title": "Quanto tempo passa fra due lavorazioni?",
+    "paragraphs": [
+      "Per preparare un’offerta possono bastare venti minuti, anche quando il cliente aspetta tre giorni. Se il preventivo rimane fermo in attesa di un’approvazione, velocizzare la compilazione incide poco. Esaminiamo alcune pratiche recenti e distinguiamo il tempo di lavoro dall’attesa di informazioni o decisioni.",
+      "Proviamo a cambiare un solo passaggio su un gruppo di richieste confrontabili. Per esempio, introduciamo una scheda iniziale con le misure che l’ufficio tecnico chiede più spesso. Confrontiamo i tempi di risposta e quante volte la pratica torna indietro per informazioni mancanti."
+    ]
+  },
+  "soluzioni/audit-progetti": {
+    "photo": "progetto.webp",
+    "alt": "Revisione del piano di lavoro con i documenti del progetto",
+    "variant": " story-case",
+    "label": "Il nostro approccio",
+    "title": "Come capire se una consegna rispetta il preventivo",
+    "paragraphs": [
+      "Una voce come “integrazione con il magazzino” può indicare un aggiornamento giornaliero oppure una verifica a ogni acquisto. Raccogliamo offerta, specifiche e modifiche concordate, poi associamo a ogni impegno un risultato osservabile. Evidenziamo i punti da chiarire con il fornitore prima di esprimere una valutazione.",
+      "Proviamo il percorso ordinario e alcune eccezioni, come l’acquisto simultaneo dell’ultimo pezzo. Per ogni differenza registriamo le condizioni della prova, il risultato atteso e quello ottenuto. Il documento finale distingue i problemi che ostacolano l’avvio dalle migliorie che si possono pianificare in seguito."
+    ]
+  },
+  "soluzioni/backup-disaster-recovery": {
+    "photo": "sistemi.webp",
+    "alt": "Console di amministrazione su un monitor",
+    "variant": " story-case",
+    "label": "Il nostro approccio",
+    "title": "Un archivio recuperato deve tornare utilizzabile",
+    "paragraphs": [
+      "Un progetto può includere disegni, allegati e riferimenti a cartelle condivise. Ripristinare il solo file principale potrebbe lasciare lo studio con un documento incompleto. Identifichiamo quali elementi devono essere salvati insieme, quanto indietro occorre poter tornare e quale intervallo di lavoro l’azienda è in grado di ricostruire.",
+      "In un ambiente separato recuperiamo una versione concordata e chiediamo a un referente di aprirla con il programma abituale. Annotiamo il tempo necessario, gli elementi mancanti e i passaggi che dipendono da fornitori esterni. Il verbale della prova diventa il riferimento per i controlli successivi."
+    ]
+  },
+  "soluzioni/business-continuity": {
+    "photo": "continuita.webp",
+    "alt": "Sala operativa con tavolo e sedute",
+    "variant": " story-case",
+    "label": "Il nostro approccio",
+    "title": "Quali attività possono aspettare fino a domani?",
+    "paragraphs": [
+      "Un fermo di due ore può essere gestibile per l’ufficio acquisti e bloccare del tutto le spedizioni. Incontriamo i referenti per capire quali attività hanno una scadenza ravvicinata, di quali dati hanno bisogno e quali alternative sono già disponibili. Da qui ricaviamo l’ordine di ripresa dei servizi.",
+      "Simuliamo una giornata in cui il gestionale non è disponibile. Chi autorizza la partenza di un ordine? Dove si annotano i colli usciti? Come si evita di preparare due volte la stessa spedizione alla riapertura? Traduciamo le risposte in una procedura breve e assegniamo a ogni reparto una verifica da eseguire."
+    ]
+  },
+  "soluzioni/digital-engineering": {
+    "photo": "software.webp",
+    "alt": "Sviluppatori alle postazioni di lavoro",
+    "variant": " story-case",
+    "label": "Il nostro approccio",
+    "title": "Quando il gestionale si ferma a metà del lavoro",
+    "paragraphs": [
+      "Il tuo programma emette fatture e tiene il magazzino, ma per preparare un preventivo servono ancora un foglio di calcolo e tre telefonate. È il punto da cui partire per decidere se integrare il software esistente o sviluppare un’applicazione dedicata. Ricostruiamo una commessa insieme a chi la segue, annotando quali dati arrivano dal cliente, chi può modificare i prezzi e quando la disponibilità va ricontrollata.",
+      "Prima di scrivere tutto il programma, ti facciamo provare il passaggio più delicato in un prototipo. Se un cliente cambia una quantità dopo la conferma, il commerciale deve poter risalire al prezzo approvato e il magazzino deve vedere soltanto la versione valida. Proviamo anche consegne parziali e annullamenti. Queste verifiche diventano criteri di collaudo, così sai esattamente che cosa deve funzionare alla consegna."
+    ],
+    "detail": [
+      "Progettazione e sviluppo",
+      "Definiamo insieme i requisiti e realizziamo soluzioni modulari, documentate e verificabili. L’interfaccia accompagna le persone nelle attività quotidiane."
+    ]
+  },
+  "soluzioni/fabbisogni-innovazione": {
+    "photo": "metodo.webp",
+    "alt": "Schemi e appunti per organizzare le fasi di un progetto",
+    "variant": " story-case",
+    "label": "Il nostro approccio",
+    "title": "Come scegliere fra tre investimenti urgenti",
+    "paragraphs": [
+      "Un reparto chiede nuovi computer, un altro vuole automatizzare gli ordini e la direzione ha bisogno di dati aggiornati. Per confrontare richieste così diverse stimiamo quanto spesso si presenta il problema, chi ne risente e quali altri interventi dipendono dalla sua soluzione.",
+      "Mettiamo in evidenza i prerequisiti. Un cruscotto delle vendite, per esempio, resta poco attendibile se le sedi usano codici diversi per lo stesso prodotto. Possiamo quindi proporre una prima fase dedicata alle anagrafiche e indicare come controllarne la qualità prima di acquistare altri strumenti."
+    ]
+  },
+  "soluzioni/formazione-professionale": {
+    "photo": "formazione.webp",
+    "alt": "Gruppo di lavoro durante una lezione alla lavagna",
+    "variant": " story-case",
+    "label": "Il nostro approccio",
+    "title": "Una lezione che si può ripetere alla propria scrivania",
+    "paragraphs": [
+      "In un corso sul CRM, chi lavora al banco deve saper riconoscere un contatto esistente, mentre il responsabile commerciale vuole capire quali trattative sono ferme. Raccogliamo esempi dai diversi reparti e prepariamo un ambiente di esercitazione con dati fittizi. Ogni partecipante lavora su una situazione che ritroverà nella propria giornata.",
+      "Alla fine del percorso proponiamo una variante dell’esercizio, senza la guida del docente. Osserviamo dove le persone esitano e trasformiamo quei passaggi in brevi istruzioni illustrate. Per chi entra in azienda in un secondo momento, possiamo organizzare le lezioni in una piattaforma e-learning con materiali, prove pratiche e un riepilogo dei progressi."
+    ],
+    "detail": [
+      "Corsi e piattaforme",
+      "Organizziamo incontri, materiali ed esercitazioni. Se serve, realizziamo lo spazio digitale per distribuire e seguire i corsi."
+    ]
+  },
+  "soluzioni/growth-strategy": {
+    "photo": "strategia.webp",
+    "alt": "Presentazione di un piano commerciale al gruppo di lavoro",
+    "variant": " story-case",
+    "label": "Il nostro approccio",
+    "title": "Quali clienti vale la pena raggiungere per primi?",
+    "paragraphs": [
+      "Aprire un nuovo canale di vendita cambia anche il lavoro di chi prepara le offerte e segue i clienti dopo l’acquisto. Per valutare una rete di rivenditori, ad esempio, ricostruiamo il tempo necessario per attivare un punto vendita, il supporto richiesto e la frequenza dei riordini. Confrontiamo queste attività con quelle della vendita diretta.",
+      "Scegliamo un territorio e un gruppo di clienti su cui fare una prova. Prepariamo la proposta, i materiali e una sequenza di contatti che il team possa gestire con le risorse disponibili. Al termine leggiamo insieme le trattative aperte, il margine stimato e i motivi di rinuncia. Sono gli elementi con cui decidere se ampliare il progetto, cambiare offerta o interrompere la prova."
+    ],
+    "detail": [
+      "Piano commerciale",
+      "Scegliamo i mercati e i canali da valutare. Per ciascuno definiamo azioni, scadenze e indicatori."
+    ]
+  },
+  "soluzioni/it-consulting": {
+    "photo": "consulenza.webp",
+    "alt": "Due persone esaminano le schermate di un software",
+    "variant": " story-case",
+    "label": "Il nostro approccio",
+    "title": "Prima di cambiare programma, valuta il costo del passaggio",
+    "paragraphs": [
+      "Una licenza più conveniente può richiedere mesi di lavoro per trasferire archivi, ricostruire report e formare i reparti. Partiamo dalle operazioni che l’azienda deve continuare a svolgere durante il cambiamento. Chiediamo ai fornitori di dimostrare lo stesso flusso, con dati di prova e con le eccezioni che oggi richiedono un intervento manuale.",
+      "Nel confronto distinguiamo i costi iniziali dai canoni e dal tempo che dovrà dedicare il personale interno. Indichiamo quali collegamenti sono disponibili, quali richiedono sviluppo e come recuperare i dati alla fine del contratto. La decisione può anche essere mantenere il sistema attuale e sostituire soltanto un modulo."
+    ],
+    "detail": [
+      "Dall’analisi alla roadmap.",
+      "Ordiniamo le priorità e affianchiamo la selezione delle soluzioni."
+    ]
+  },
+  "soluzioni/it-infrastructure": {
+    "photo": "infrastruttura.webp",
+    "alt": "Armadi server e connessioni fra apparati",
+    "variant": " story-case",
+    "label": "Il nostro approccio",
+    "title": "Una rete dimensionata sulle ore di punta",
+    "paragraphs": [
+      "Al mattino il personale apre il gestionale, i terminali leggono i codici e l’ufficio tecnico sincronizza i progetti. Un test fatto a sede vuota racconta poco di quel momento. Rileviamo come si distribuisce il lavoro fra connessione, rete interna, server e servizi esterni. Per ogni applicazione individuiamo chi la usa e cosa accade se diventa indisponibile.",
+      "Il progetto mette in relazione la planimetria con le postazioni e con i servizi che devono restare raggiungibili. Confrontiamo quali risorse tenere in sede e quali affidare al cloud, considerando costi ricorrenti e tempi di ripresa. Dopo l’installazione ripetiamo le prove dalle postazioni di lavoro e lasciamo una mappa aggiornata degli apparati, utile anche per l’assistenza futura."
+    ],
+    "detail": [
+      "Progettare continuità e controllo.",
+      "L’architettura viene dimensionata sugli ambienti e sulle necessità operative. La documentazione rende il sistema comprensibile anche dopo l’installazione."
+    ]
+  },
+  "soluzioni/marketing-comunicazione": {
+    "photo": "comunicazione.webp",
+    "alt": "Dettaglio dell’obiettivo di una fotocamera",
+    "variant": " story-case",
+    "label": "Il nostro approccio",
+    "title": "Dal primo annuncio alla conversazione con chi vende",
+    "paragraphs": [
+      "Per preparare una campagna partiamo da una vendita che vorresti ripetere. Chiediamo al commerciale quale dubbio aveva il cliente, che cosa lo ha convinto e perché ha scelto proprio quel prodotto. Usiamo queste risposte per decidere cosa mostrare in foto, quale passaggio raccontare in video e quale domanda fare nella pagina di destinazione.",
+      "Immagina due annunci per uno showroom. Il primo porta molte richieste di prezzo, il secondo genera meno messaggi ma più appuntamenti. Per decidere dove investire, confrontiamo il costo delle visite effettive e gli esiti dei preventivi. Nel resoconto distinguiamo il budget speso sui canali pubblicitari dal lavoro di produzione e gestione, con una proposta concreta per la prova successiva."
+    ],
+    "detail": [
+      "Una strategia che arriva all’esecuzione.",
+      "Partiamo da pubblico, offerta e percorso di acquisto. Definiamo messaggi, canali, attività e strumenti di misurazione prima di attivare le campagne."
+    ]
+  },
+  "soluzioni/modelli-organizzativi": {
+    "photo": "organizzazione.webp",
+    "alt": "Riunione operativa tra i referenti di un progetto",
+    "variant": " story-case",
+    "label": "Il nostro approccio",
+    "title": "Chi decide quando una richiesta esce dallo standard?",
+    "paragraphs": [
+      "Una consegna urgente, una variazione di prezzo o una richiesta di reso mettono alla prova il modo in cui l’azienda prende decisioni. Partiamo da un caso recente e chiediamo a ciascun reparto quando è intervenuto, quali informazioni aveva e da chi aspettava una risposta.",
+      "Prepariamo una matrice delle responsabilità con esempi di decisioni ordinarie ed eccezioni. Per ogni passaggio specifichiamo chi decide, chi viene informato e chi può sostituire il referente assente. Proviamo le regole su una pratica reale prima di configurare permessi e notifiche nel gestionale."
+    ]
+  },
+  "soluzioni/privacy-governance": {
+    "photo": "digitale.webp",
+    "alt": "Uso di uno smartphone davanti al computer",
+    "variant": " story-case",
+    "label": "Il nostro approccio",
+    "title": "Il percorso di un dato, dal modulo alla fine del rapporto",
+    "paragraphs": [
+      "Prendiamo una richiesta di contatto. Il messaggio può finire nella posta, nel CRM, sul telefono di un venditore e in un foglio usato per il riepilogo mensile. Per capire chi gestisce quelle informazioni, seguiamo una richiesta di esempio e ricostruiamo quali copie vengono create, a chi sono accessibili e per quale attività vengono utilizzate.",
+      "Con i responsabili dei reparti valutiamo quali passaggi semplificare e quali decisioni documentare. Proviamo situazioni comuni, come il cambio di mansione di un collega o la richiesta di aggiornare un recapito. Per ogni caso prepariamo istruzioni di lavoro, un referente e un modo per controllare che l’intervento sia stato completato in tutti gli strumenti coinvolti."
+    ],
+    "detail": [
+      "Governance applicabile.",
+      "Documentazione e procedure devono essere comprensibili alle persone che le utilizzano. Affianchiamo l’organizzazione nella definizione di ruoli, priorità e verifiche."
+    ]
+  },
+  "soluzioni/reti-aziendali": {
+    "photo": "magazzino.webp",
+    "alt": "Corsie e aree di smistamento di un magazzino",
+    "variant": " story-case",
+    "label": "Il nostro approccio",
+    "title": "La rete si prova dove lavorano le persone",
+    "paragraphs": [
+      "Un terminale può ricevere bene il segnale da fermo e perdere la sessione mentre passa da una corsia all’altra. Seguiamo il tragitto di un operatore con il dispositivo che usa ogni giorno, verificando dove si interrompe la lettura o si ritarda la conferma. Scaffalature, pareti e aree di carico entrano nella progettazione.",
+      "Definiamo la posizione dei punti di accesso, i collegamenti cablati e le aree riservate agli ospiti. Durante il collaudo ripercorriamo i tragitti con il magazzino in attività. La mappa finale collega ciascuna zona agli apparati che la servono, così chi presta assistenza ha un riferimento preciso."
+    ]
+  },
+  "soluzioni/seo-sem": {
+    "photo": "report.webp",
+    "alt": "Rapporto con grafici e indicatori su un computer portatile",
+    "variant": " story-case",
+    "label": "Il nostro approccio",
+    "title": "Una pagina diversa per ogni intenzione di ricerca",
+    "paragraphs": [
+      "Una persona che cerca il costo di un gestionale sta ancora facendo confronti. Chi cerca un software per gestire interventi sul campo ha già in mente un’attività precisa. Per la prima domanda può essere utile una guida ai fattori di costo. Per la seconda mostriamo come un tecnico riceve l’incarico, registra i materiali e chiude il rapporto di lavoro.",
+      "Usiamo le domande raccolte dai venditori per organizzare le pagine e scegliere quali ricerche provare con annunci a pagamento. Separiamo le visite organiche da quelle acquistate e, quando sono disponibili i dati, confrontiamo i contatti con gli appuntamenti fissati. Una pagina che riceve visite ma genera richieste fuori zona può avere bisogno di indicazioni geografiche più chiare."
+    ],
+    "detail": [
+      "Organico e campagne.",
+      "Struttura tecnica, contenuti e campagne vengono coordinati intorno alle priorità commerciali."
+    ]
+  },
+  "soluzioni/server-e-reti": {
+    "photo": "rete.webp",
+    "alt": "Cavi di rete su un pannello di connessione numerato",
+    "variant": " story-case",
+    "label": "Il nostro approccio",
+    "title": "Lavorare sullo stesso progetto da sedi diverse",
+    "paragraphs": [
+      "Due sedi possono avere connessioni veloci e impiegare comunque molto tempo per aprire un disegno. Un programma che legge decine di file collegati risente di ogni attesa fra il computer e il server. Per scegliere dove tenere gli archivi proviamo ad aprire, modificare e salvare un progetto rappresentativo da entrambe le sedi.",
+      "Confrontiamo un archivio centrale con l’accesso remoto a una postazione vicina ai dati. Nel piano di passaggio indichiamo quali cartelle trasferire per prime, chi controlla le versioni e quando dismettere il vecchio percorso. A fine lavoro ripetiamo la prova con più colleghi collegati insieme."
+    ]
+  },
+  "soluzioni/sistemi-hardware": {
+    "photo": "componenti.webp",
+    "alt": "Circuiti integrati su una scheda elettronica",
+    "variant": " story-case",
+    "label": "Il nostro approccio",
+    "title": "La scelta della macchina parte dal file più impegnativo",
+    "paragraphs": [
+      "Un disegnatore che ruota un modello tridimensionale, un addetto che apre decine di schede e una cassa collegata a più periferiche richiedono configurazioni diverse. Osserviamo dove si presenta il rallentamento e verifichiamo se memoria, disco o scheda grafica sono il limite effettivo. Controlliamo anche gli accessori da conservare.",
+      "Prima di estendere il rinnovo a tutto l’ufficio prepariamo una postazione campione con le applicazioni e le periferiche previste. Chi la utilizzerà esegue un’attività completa. Da questa prova ricaviamo la configurazione definitiva, il piano di consegna per reparti e l’elenco delle impostazioni da trasferire."
+    ]
+  },
+  "soluzioni/siti-web-e-commerce": {
+    "photo": "progettazione.webp",
+    "alt": "Disegno a matita della struttura di una pagina web",
+    "variant": " story-case",
+    "label": "Il nostro approccio",
+    "title": "Cosa serve al cliente per fare il passo successivo?",
+    "paragraphs": [
+      "Chi deve scegliere un serramento potrebbe voler confrontare materiali, vedere una posa simile alla propria e capire quali misure inviare. Un rivenditore che riordina lo stesso articolo, invece, vuole trovare il codice e conoscere la disponibilità. Prima di disegnare le pagine studiamo le domande che arrivano al telefono e le ricerche più frequenti. Da lì costruiamo il percorso per ciascun tipo di acquirente.",
+      "Prepariamo una scheda completa e la proviamo su telefono. Verifichiamo come cambiano prezzo, tempi e spese di spedizione quando si seleziona una variante. Se il sito raccoglie preventivi, controlliamo che il commerciale riceva anche la configurazione scelta. Per un negozio collegato al gestionale seguiamo un ordine di prova fino alla preparazione del pacco, compreso il caso di un articolo esaurito."
+    ],
+    "detail": [
+      "Siti e negozi online",
+      "Definiamo la struttura, prepariamo le pagine e integriamo i servizi necessari per raccogliere richieste o vendere online."
+    ]
+  },
+  "soluzioni/sviluppo-progetti": {
+    "photo": "prototipo.webp",
+    "alt": "Interfacce di un progetto digitale sul monitor",
+    "variant": " story-case",
+    "label": "Il nostro approccio",
+    "title": "Una prima consegna che il reparto possa provare",
+    "paragraphs": [
+      "In un portale per rivenditori si potrebbe iniziare dal catalogo, dal listino o dallo storico degli acquisti. Per decidere scegliamo un’attività che dia un risultato completo. Un cliente abituale deve poter trovare un prodotto già acquistato, controllarne il prezzo e inviare una richiesta corretta.",
+      "Scomponiamo il percorso in schermate, dati da collegare e decisioni da prendere con i fornitori. Ogni fase ha un referente e una prova di accettazione. Se emerge una nuova esigenza, rendiamo visibile l’effetto che avrà sui costi e sulla consegna prima di inserirla nel piano."
+    ]
+  },
+  "soluzioni/virtualizzazione": {
+    "photo": "piattaforme.webp",
+    "alt": "Computer portatile illuminato su fondo scuro",
+    "variant": " story-case",
+    "label": "Il nostro approccio",
+    "title": "Che cosa spostare insieme e cosa tenere separato",
+    "paragraphs": [
+      "Il gestionale può dipendere da un archivio, da un servizio di stampa e da una licenza legata alla macchina attuale. Prima di trasferirlo ricostruiamo queste dipendenze con il fornitore e stimiamo le risorse necessarie nei momenti di maggiore utilizzo, per esempio durante la chiusura del mese.",
+      "Prepariamo un ambiente di prova, verifichiamo l’avvio delle applicazioni nell’ordine corretto e facciamo eseguire un ciclo di lavoro al reparto interessato. Stabiliamo anche entro quale momento è possibile rinviare la migrazione e come riallineare le operazioni registrate durante il passaggio."
+    ]
+  },
+  "soluzioni": {
+    "photo": "competenze.webp",
+    "alt": "Strumenti e materiali condivisi sul tavolo di lavoro",
+    "variant": " story-reverse",
+    "label": "Orientarsi nella scelta",
+    "title": "Da quale servizio conviene cominciare?",
+    "paragraphs": [
+      "Se le richieste sono poche, guardiamo come i clienti trovano l’azienda e cosa vedono quando arrivano sul sito. Quando le richieste ci sono ma le risposte tardano, seguiamo il percorso tra la posta, il venditore e chi prepara il preventivo. Il punto in cui il lavoro si interrompe orienta la prima scelta.",
+      "Puoi entrare da una singola area o coinvolgere più competenze. Per aprire una sede, ad esempio, possiamo progettare la rete, predisporre le postazioni e formare i colleghi sul gestionale. Concordiamo un ordine di intervento che tenga conto delle dipendenze fra fornitori e della data di apertura."
+    ]
+  },
+  "ventures/apulia-taste-experience": {
+    "photo": "alimentari.webp",
+    "alt": "Frutta e ortaggi sui banchi di un negozio",
+    "variant": "",
+    "label": "Da vicino",
+    "title": "Come raccontare un prodotto a chi non può assaggiarlo",
+    "paragraphs": [
+      "Un acquirente che incontra per la prima volta un produttore pugliese vuole capire come usare una specialità e in quale occasione servirla. Per Apulia Taste Experience lavoriamo sul rapporto fra racconto del territorio, fotografie e informazioni utili alla scelta.",
+      "La scheda di un prodotto deve dialogare con il resto del catalogo. Ci interessa come una persona compone un ordine con referenze di produttori diversi e in quale momento ha bisogno di conoscere formati, disponibilità e modalità di consegna."
+    ]
+  },
+  "ventures/dimora": {
+    "photo": "dimora.webp",
+    "alt": "Interno di una casa con zona giorno arredata",
+    "variant": "",
+    "label": "Il progetto",
+    "title": "Dall’idea di ristrutturare alla prima visita tecnica",
+    "paragraphs": [
+      "Una famiglia che vuole rinnovare il soggiorno può avere fotografie e una pianta, ma non sapere se interpellare prima un progettista o un’impresa. Per Dimora stiamo studiando come raccogliere le informazioni che chiariscono il tipo di intervento, la zona e la fase in cui si trova il progetto.",
+      "Dal lato del professionista, una richiesta utile dovrebbe permettere di valutare competenze, distanza e disponibilità prima di fissare un sopralluogo. Il confronto con artigiani, progettisti e imprese ci aiuta a definire quali domande inserire nel percorso e quali dettagli lasciare alla conversazione diretta."
+    ],
+    "detail": [
+      "Ambiti",
+      "La piattaforma è pensata per mettere in relazione chi cerca un servizio con chi lo offre."
+    ]
+  },
+  "ventures": {
+    "photo": "architettura.webp",
+    "alt": "Spazio abitativo con cucina e scala interna",
+    "variant": " story-reverse",
+    "label": "Orientarsi nella scelta",
+    "title": "Dal territorio al progetto digitale",
+    "paragraphs": [
+      "Mettere in relazione chi cerca un professionista e chi può svolgere il lavoro richiede scelte diverse dalla vendita di una specialità alimentare. In entrambi i casi studiamo quali informazioni aiutano l’utente a decidere se proseguire.",
+      "Lavoriamo sui passaggi fra la pagina e l’attività concreta. Per la casa può essere la preparazione di un sopralluogo, per una bottega la composizione di un ordine che coinvolge più produttori."
+    ]
+  }
+}

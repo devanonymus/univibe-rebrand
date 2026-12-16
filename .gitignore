@@ -9,3 +9,4 @@ build-aruba-*/
 **/private/config.php
 **/private/quota.php
 **/private/tickets.php
+*.tsbuildinfo

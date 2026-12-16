@@ -1,0 +1,151 @@
+.company-details {padding-block:52px;border-top:1px solid var(--silver)}
+.company-details h2,.nfc-other h2 {font-size:26px;margin-bottom:12px}
+.nfc {--space:clamp(60px,6.6vw,104px);color:var(--ink);font-size:clamp(16px,1.22vw,19px)}
+.nfc h2 {font-size:clamp(34px,3.55vw,56px);line-height:1.13}
+.nfc h3 {font-size:clamp(21px,1.85vw,30px);letter-spacing:-.036em}
+.nfc .eyebrow {color:#2735c2;letter-spacing:.105em;font-size:12px;margin:0 0 20px;line-height:1.42}
+.nfc .eyebrow span {flex-shrink:0}
+.nfc-intro {display:grid;grid-template-columns:1.07fr 1fr;gap:4.7%;align-items:center;padding-block:clamp(50px,5vw,86px)}
+.nfc-intro h1 {font-size:clamp(46px,4.54vw,73px);font-weight:700;letter-spacing:-.054em;line-height:1.075;text-wrap:initial}
+.nfc-intro h1 span {display:block;color:var(--blue)}
+.nfc-lead {margin:24px 0 22px;max-width:51ch;line-height:1.63;text-wrap:pretty}
+.nfc-price,.nfc-deals p {display:flex;align-items:baseline;gap:8px;color:#333d59;font-size:15px}
+.nfc-price strong,.nfc-deals strong {font:700 clamp(34px,2.95vw,48px)/1.22 Manrope,sans-serif;letter-spacing:-.055em;color:var(--ink)}
+.nfc-benefits {display:flex;flex-wrap:wrap;gap:5px 20px;list-style:none;padding:0;margin:11px 0 30px}
+.nfc-benefits li,.nfc-deals span {display:flex;align-items:center;gap:6px;color:#26314a;font-size:14px}
+.nfc-benefits svg,.nfc-deals span svg {color:var(--blue);stroke-width:2.5}
+.nfc-actions {display:flex;align-items:center;flex-wrap:wrap;gap:10px 26px}
+.nfc .nfc-contact {font-size:15px;font-weight:500;gap:10px;justify-content:center;min-height:54px;padding:14px 22px;border-radius:32px;color:#fff;background:var(--blue)}
+.nfc .nfc-contact:hover {background:#212ec6}
+.nfc .nfc-contact:hover svg {transform:none}
+.nfc-actions a:last-child {display:flex;align-items:center;gap:9px;font-size:15px;font-weight:500;min-height:44px}
+.nfc-actions a:last-child:hover {color:#2032d6}
+.nfc-product {border-radius:24px;background:#edf0fb;margin:0;overflow:hidden}
+.nfc-stage {position:relative;container-type:inline-size;aspect-ratio:1.4;background:linear-gradient(130deg,#f3f5ff,#d6def5)}
+.nfc-plaque {width:44.5%;aspect-ratio:1;position:absolute;display:flex;flex-direction:column;align-items:center;justify-content:center;color:white;
+ border-radius:9%;border:1.5px solid #aebafa;box-shadow:inset 0 1px 2px #cdd8ff,0 1px 0 #bac8f4,0 2px 0 var(--rim),0 4px 0 var(--rim),0 6px 1px var(--rim),0 10px 12px #17209440,1.4cqw 3.2cqw 4cqw #1b2c653d}
+.nfc-plaque.black {--rim:#080b14;background:linear-gradient(130deg,#101321 24%,#353b4b 52%,#202432 53%,#090b13 95%);right:8.5%;top:11%;transform:rotate(12deg);border-color:#555c71}
+.nfc-plaque.blue {--rim:#16218f;background:linear-gradient(135deg,#263ada 10%,#5869ff 49%,#4356f6 50%,#2031da 95%);left:8.5%;bottom:11%;transform:rotate(-12deg)}
+.nfc-plaque svg {width:32%;height:auto;margin-bottom:1.6cqw}
+.nfc-plaque b {font:700 4.65cqw/1.05 Manrope,sans-serif;letter-spacing:-.055em;text-align:center}
+.nfc-plaque span {font:500 1.94cqw/1.3 Inter,sans-serif;margin-top:3.2cqw}
+.nfc-product figcaption {background:#edf0fb;padding:20px 26px;display:grid;grid-template-columns:auto auto;gap:3px 8px;line-height:1.45;font-size:14px}
+.nfc-product figcaption strong {font:700 17px/1.35 Manrope,sans-serif;grid-column:1/-1}
+.nfc-product small {text-align:right;color:#46526d;font-size:12px;align-self:center}
+.nfc-grid {display:grid;grid-template-columns:40% 1fr;gap:9%;align-items:start}
+.nfc-how,.nfc-local,.nfc-end,.nfc-section {padding-block:var(--space)}
+.nfc-how {background:var(--offwhite)}
+.nfc h2+p {margin-top:19px;line-height:1.68}
+.nfc-how ol {margin:0;padding:0;list-style:none}
+.nfc-how li {display:flex;gap:24px;align-items:baseline;border-bottom:1px solid #cdd2e0;padding:21px 0;font:600 clamp(19px,1.6vw,26px)/1.36 Manrope,sans-serif;letter-spacing:-.025em}
+.nfc-how li:first-child {padding-top:0}
+.nfc-how li span {color:#3444df;font:500 15px Inter,sans-serif;letter-spacing:0}
+.nfc-deals,.nfc-places>div {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4%;margin-top:44px}
+.nfc-deals>div {border-top:3px solid var(--blue);padding-top:25px}
+.nfc-deals p {margin:16px 0 10px;flex-wrap:wrap}
+.nfc-deals strong {font-size:clamp(38px,3.5vw,56px)}
+.nfc-deals .action {margin-top:28px}
+.nfc-note {font-size:15px;line-height:1.7;max-width:90ch;margin-top:36px}
+.nfc-places {padding-top:0}
+.nfc-places h2 {border-top:1px solid var(--silver);padding-top:var(--space)}
+.nfc-places>div {grid-template-columns:repeat(4,minmax(0,1fr));gap:3%}
+.nfc-places svg,.nfc-local svg,.nfc-faq svg {color:var(--blue)}
+.nfc-places h3 {font-size:clamp(21px,1.65vw,27px);margin:18px 0 10px;line-height:1.23}
+.nfc-local {background:#e8ebff}
+.nfc-local svg {margin-bottom:20px}
+.nfc-local p {font:500 clamp(20px,1.9vw,30px)/1.48 Manrope,sans-serif;letter-spacing:-.025em;color:var(--ink);align-self:center}
+.nfc-faq details {border-block-end:1px solid #cdd2e0}
+.nfc-faq summary {display:flex;align-items:center;justify-content:space-between;gap:18px;list-style:none;cursor:pointer;font:600 clamp(18px,1.4vw,23px)/1.42 Manrope,sans-serif;letter-spacing:-.02em;padding-block:21px}
+.nfc-faq summary::-webkit-details-marker {display:none}
+.nfc-faq details[open] svg {transform:rotate(45deg)}
+.nfc-faq details p {padding:0 30px 24px 0}
+.nfc-end {background:#101632;color:#fff}
+.nfc-end .nfc-grid {grid-template-columns:54% 1fr;align-items:center}
+.nfc-end p {color:white;margin-bottom:15px}
+.nfc-end .action {background:white;color:#101632}
+.nfc-end .action:hover {background:var(--mist)}
+.nfc-other {padding-block:50px;display:flex;align-items:center;justify-content:space-between;gap:28px}
+.nfc-other h2 {font-size:24px;margin:0}
+.nfc-other h2+p {font-size:16px;margin-top:10px;max-width:65ch}
+.nfc-other a {flex-shrink:0}
+.nfc-dock {display:none}
+@media (max-width:1080px){
+ .nfc-deals .action {font-size:14px;padding-inline:16px}
+ .nfc-product figcaption {display:flex;flex-direction:column;padding:17px 20px}
+ .nfc-product small {align-self:start}
+ .nfc-actions {gap:6px 14px}
+ .nfc-actions .action {padding-inline:16px}
+ .nfc-actions a:last-child {font-size:14px}
+ .nfc-grid {gap:6%}
+}
+@media (max-width:900px){
+ .nfc-intro {display:flex;flex-direction:column;align-items:stretch;gap:34px;padding-block:44px;max-width:750px}
+ .nfc-intro h1 {font-size:clamp(36px,7vw,60px)}
+ .nfc-lead {max-width:64ch}
+ .nfc-places>div {grid-template-columns:1fr 1fr;gap:32px}
+ .nfc-deals {gap:2%}
+ .nfc-deals .action {padding-inline:12px;font-size:13px;gap:6px}
+ .nfc-deals strong {font-size:32px}
+ .nfc-deals p {font-size:13px}
+}
+@media (max-width:760px){
+ .nfc {--space:48px}
+ .nfc-intro {padding-top:30px;gap:26px}
+ .nfc-intro h1 {font-size:clamp(28px,8.35vw,54px);line-height:1.1}
+ .nfc .eyebrow {font-size:10.5px;letter-spacing:.07em;margin-bottom:14px;gap:7px}
+ .nfc h2 {font-size:clamp(30px,7.6vw,40px)}
+ .nfc-lead {margin:16px 0 14px;line-height:1.54}
+ .nfc-benefits {display:grid;margin:7px 0 10px;gap:2px}
+ .nfc-benefits li {font-size:14px}
+ .nfc-price {font-size:14px}
+ .nfc-actions .nfc-contact {display:none}
+ .nfc-actions a:last-child {color:#2735c2;font-size:15px}
+ .nfc-product {border-radius:16px}
+ .nfc-product figcaption {padding:14px 16px}
+ .nfc-product figcaption strong {font-size:16px}
+ .nfc-grid,.nfc-end .nfc-grid,.nfc-deals,.nfc-other {display:flex;flex-direction:column;gap:26px;align-items:stretch}
+ .nfc-how li {font-size:19px;gap:14px;padding:18px 0}
+ .nfc-how li:first-child {padding-top:0}
+ #offerte {padding-top:24px}
+ .nfc-deals {margin-top:20px;gap:20px}
+ .nfc-deals>div {padding-top:14px;display:grid;grid-template-columns:1fr auto;align-items:center;gap:10px 4px;border-top-width:2px}
+ .nfc-deals h3 {font-size:20px}
+ .nfc-deals p {margin:0;flex-direction:column;gap:2px;align-items:flex-end;grid-row:span 2}
+ .nfc-deals span {font-size:13px;gap:4px}
+ .nfc-deals .action {grid-column:1/-1;margin:4px 0 0;width:100%;font-size:15px;min-height:48px}
+ .nfc-note {margin-top:24px;font-size:14px}
+ .nfc-places>div {gap:28px 18px;margin-top:26px}
+ .nfc-places h3 {font-size:19px;margin-top:12px}
+ .nfc-places p {font-size:15px}
+ .nfc-faq summary {padding-block:17px}
+ .nfc-faq details p {padding-right:8px}
+ .nfc-other {gap:12px;padding-block:36px}
+ .nfc-other h2 {font-size:23px}
+ /* A separate scroll viewport reserves the entire dock, including the safe area. */
+ html:has(.nfc-dock) {overflow:hidden}
+ body:has(.nfc-dock) {--dock:calc(72px + env(safe-area-inset-bottom,0px));height:calc(100vh - var(--dock));height:calc(100dvh - var(--dock));overflow-y:auto;scroll-padding-block:82px 14px}
+ .nfc-dock {position:fixed;inset:auto 0 0;height:var(--dock);display:flex;align-items:center;justify-content:space-between;gap:6px;border-top:1px solid #cfd4e3;background:white;padding:10px var(--gutter) calc(10px + env(safe-area-inset-bottom,0px));z-index:90}
+ .nfc-dock>span {font-size:16px;font-weight:600;line-height:1.3;letter-spacing:-.035em}
+ .nfc-dock small {display:block;color:#434c65;font:400 12px/1.4 Inter,sans-serif;letter-spacing:0}
+ .nfc-dock .action {min-height:48px;font-size:14px;gap:7px;padding-inline:15px}
+ body:has(dialog[open],.cookie-banner:not([hidden]),[role="dialog"][aria-modal="true"]:not([hidden])) .nfc-dock {display:none}
+}
+@media(max-width:370px){
+ .nfc-dock {padding-inline:12px}
+ .nfc-dock .action {font-size:13px;padding:11px;gap:5px}
+ .nfc-dock>span {font-size:14px}
+ .nfc-places>div {grid-template-columns:1fr}
+ .nfc-deals h3 {font-size:18px}
+ .nfc-deals strong {font-size:27px}
+ .nfc-deals span {font-size:12px}
+}
+
+.footer-bottom>div {flex-wrap:wrap}
+body:has(.nfc) .ticket-launch {position:static;background:white;box-shadow:none;padding:0;min-height:42px;width:42px;color:var(--blue)}
+body:has(.nfc) .ticket-launch:hover {background:#edf0ff}
+body:has(.nfc) .ticket-launch span {display:none}
+@media(min-width:981px) and (max-width:1220px){
+ body:has(.nfc) .header-inner {gap:12px}
+ body:has(.nfc) .header-actions {gap:3px}
+ body:has(.nfc) .desktop-nav {gap:14px}
+}

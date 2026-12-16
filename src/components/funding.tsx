@@ -1,3 +1,4 @@
+import {Story} from '@/components/story';
 import Link from 'next/link';
 import {ArrowUpRight,ArrowDown,ExternalLink,MapPin,FileCheck2,Layers3,Waypoints,Server,ClipboardList} from 'lucide-react';
 import {grants,grantsTitle,grantsSummary,reviewDate} from '@/content/bandi';
@@ -42,6 +43,7 @@ export function FundingPage({page}:{page:ContentPage}){
  {[[MapPin,'Inquadramento','Esaminiamo la sede, il settore e l’investimento che hai in mente.'],[ClipboardList,'Progetto tecnico','Definiamo attività e preventivi con i fornitori coinvolti.'],[FileCheck2,'Attuazione','Seguiamo il collaudo e raccogliamo i documenti tecnici per la rendicontazione.']].map(([Component,t,d])=>{const Icon=Component as typeof MapPin;return <div key={String(t)}><Icon aria-hidden="true"/><div><h3>{String(t)}</h3><p>{String(d)}</p></div></div>})}
  </div>}
  </div></div></section>
+ <Story slug={page.slug}/>
  {!g?<GrantList/>:<section className="container fund-detail">
  <div><Eyebrow>Un esempio concreto</Eyebrow><h2>Il contributo di Univibe</h2><p>{g.project}</p>
  {service&&<Action variant="text" href={'/'+service.slug}>{service.title}</Action>}</div>

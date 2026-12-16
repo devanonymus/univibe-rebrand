@@ -1,3 +1,4 @@
+import {Story,Photo} from '@/components/story';
 import {FundingHome} from '@/components/funding';
 import {ServiceFinder} from '@/components/service-finder';
 import {introduction,divisions} from '@/content/catalog';
@@ -62,6 +63,7 @@ export default function Home(){
    </div>
   </nav>
 
+  <Story slug="index"/>
   <ServiceFinder/>
   <FundingHome/>
 
@@ -81,6 +83,7 @@ export default function Home(){
     <h2>Come lavoriamo</h2>
     <p>{introduction} La nostra sede operativa è a Taranto, in Puglia.</p>
     <Action href="/azienda" variant="text">Conosci Univibe</Action>
+    <Photo photo="metodo.webp" alt="Schemi e appunti per organizzare le fasi di un progetto"/>
    </div>
    <ol className="steps" id="metodo">
     {steps.map(([title,text],i)=><li key={title}>

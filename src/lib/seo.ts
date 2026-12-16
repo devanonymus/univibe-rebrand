@@ -26,7 +26,7 @@ export const titles:Record<string,string>={
  'soluzioni/ai-automation':'Automazione dei processi aziendali con AI',
  'prodotti/serravia':'Serravia CRM per lead, trattative e vendite',
  'prodotti/salon-pro':'Salon Pro, gestionale per parrucchieri e saloni',
- 'prodotti/soluzioni-nfc':'NFC per recensioni Google e contatti digitali',
+ 'prodotti/soluzioni-nfc':'Targhette NFC per recensioni Google a Taranto',
  'ventures/dimora':'Progetto Dimora, piattaforma per casa ed edilizia',
  'prodotti/uviq':'UVIQ, agenti AI per il marketing',
  'prodotti/planvibe':'Planvibe, pianificazione aziendale',
@@ -42,6 +42,7 @@ export const titles:Record<string,string>={
  'consulenza/trasformazione-digitale':'Trasformazione digitale dei processi aziendali'
 };
 const descriptions:Record<string,string>={
+ 'prodotti/soluzioni-nfc':'Targhette adesive NFC per recensioni Google da 19,90 € IVA inclusa. Configurazione inclusa e consegna su appuntamento a Taranto e provincia.',
  '':'A Taranto, in Puglia, sviluppiamo software su misura, app, siti ed e-commerce. Scopri i servizi IT e marketing di Univibe e chiedi un preventivo.',
  azienda:'Conosci Univibe Group, il team di Taranto che affianca le imprese nello sviluppo software, nella consulenza IT e nella crescita commerciale.',
  contatti:'Chiedi un preventivo per software, siti web o consulenza digitale. Scrivi a Univibe Group o chiama la sede operativa di Taranto.',
@@ -60,7 +61,9 @@ export function seoMetadata(p:Entry):Metadata{
  const description=descriptions[p.slug]||p.description;
  const url=absolute(p.slug);
  const index=site.indexable&&!hiddenRoutes.has(p.slug);
- const image={url:absolute('opengraph-image'),width:1200,height:630,alt:site.name};
+ const image=p.slug==='prodotti/soluzioni-nfc'?
+  {url:absolute('images/nfc-taranto.png'),width:1200,height:630,alt:'Targhette NFC per recensioni Google a Taranto e provincia, da 19,90 € IVA inclusa'}:
+  {url:absolute('opengraph-image'),width:1200,height:630,alt:site.name};
  return {
    title:{absolute:title},description,alternates:{canonical:url},
    robots:{index,follow:site.indexable,...(index?{googleBot:{index:true,follow:true,'max-image-preview':'large' as const,'max-snippet':-1}}:{})},
