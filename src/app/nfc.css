@@ -1,5 +1,4 @@
-.company-details {padding-block:52px;border-top:1px solid var(--silver)}
-.company-details h2,.nfc-other h2 {font-size:26px;margin-bottom:12px}
+.nfc-other h2 {font-size:26px;margin-bottom:12px}
 .nfc {--space:clamp(60px,6.6vw,104px);color:var(--ink);font-size:clamp(16px,1.22vw,19px)}
 .nfc h2 {font-size:clamp(34px,3.55vw,56px);line-height:1.13}
 .nfc h3 {font-size:clamp(21px,1.85vw,30px);letter-spacing:-.036em}

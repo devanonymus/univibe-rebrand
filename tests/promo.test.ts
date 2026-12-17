@@ -9,7 +9,7 @@ const contact={...selection,name:'Utente test',email:'utente@example.test',messa
 
 test('Il popup lascia liberi il modulo e le informative',()=>{
  for (const page of ['/','/prodotti/serravia','/soluzioni/digital-engineering']) assert.ok(eligiblePage(page));
- for (const page of ['/contatti','/privacy-policy','/cookie-policy/']) assert.equal(eligiblePage(page),false);
+ for (const page of ['/contatti','/note-legali','/privacy-policy','/cookie-policy/']) assert.equal(eligiblePage(page),false);
 });
 
 test('Il preventivo software mantiene lo sconto nella richiesta e nella bozza',()=>{

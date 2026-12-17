@@ -1,7 +1,7 @@
 import type {Metadata} from 'next';
 import {site} from './config';
 
-export const hiddenRoutes=new Set(['cerca','privacy-policy','cookie-policy']);
+export const hiddenRoutes=new Set(['cerca','note-legali','privacy-policy','cookie-policy']);
 export const titles:Record<string,string>={
  '':'Software su misura e servizi digitali a Taranto',
  bandi:'Bandi e incentivi per le imprese a Taranto e in Puglia',

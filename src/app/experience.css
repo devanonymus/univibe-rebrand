@@ -189,5 +189,11 @@ html:has(.mobile-dialog[open]){overflow:hidden}
 .buying-help .container>*{min-width:0;overflow-wrap:anywhere}
 .buying-help .action{width:fit-content;gap:14px}
 @media(max-width:900px){.buying-help .container{grid-template-columns:minmax(0,1fr)}}
-.company-info{font-size:13px;color:#434f6a;padding-bottom:24px;line-height:1.75}
+ .footer-identity {display:flex;flex-wrap:wrap;gap:4px 0;line-height:1.65}
+.footer-identity span {white-space:nowrap}
+.footer-identity span + span::before {content:"·";margin-inline:8px}
+@media (max-width:560px){
+ .footer-identity span:first-child {flex-basis:100%}
+ .footer-identity span:nth-child(2)::before {content:none}
+}
 .legal-copy p a{color:#2532bc;text-decoration:underline;text-underline-offset:3px}

@@ -16,7 +16,7 @@ export const promoHref=`/contatti?promo=${softwarePromo.id}`;
 export const promoSessionKey=`univibe-promo-${softwarePromo.id}-v1`;
 
 export function eligiblePage(path:string){
- return softwarePromo.active && !['/prodotti/soluzioni-nfc','/privacy-policy','/cookie-policy','/contatti'].includes(path.replace(/\/$/,''));
+ return softwarePromo.active && !['/prodotti/soluzioni-nfc','/note-legali','/privacy-policy','/cookie-policy','/contatti'].includes(path.replace(/\/$/,''));
 }
 
 export function matchesPromo(id:unknown,type:string,interest:string){
